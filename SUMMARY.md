@@ -1,7 +1,12 @@
 # Table of contents
 
+## Getting started
+
 * [App Launch](README.md)
   * [Login](app-launch/login.md)
+
+## Operations guide
+
 * [Main Actions](images/main_actions.md)
   * [Activities](main_actions/activities/README.md)
     * [Dashboard](main_actions/activities/mobile_dashboard..md)
@@ -32,7 +37,15 @@
     * [Log out](images/logout.md)
 * [Create a Mission](createamission-1.md)
 * [Fullfilment - My Route](images/my_route.md)
+
+## Scenarios
+
 * [No Route Mode](no-route-mode/README.md)
   * [Assign the Depot / Building](no-route-mode/assignthedepot.md)
   * [Status change](images/images/statuschange.md)
   * [Shuttle Management - Negative Scenario](images/shuttlemanagement..md)
+
+## Reference
+
+* [Find a Topic (A–Z)](reference/find-a-topic.md)
+* [Glossary](reference/glossary.md)
