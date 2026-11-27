@@ -1,8 +1,10 @@
 # Table of contents
 
+* [Introduction](README.md)
+
 ## Getting started
 
-* [App Launch](README.md)
+* [App Launch](app-launch/README.md)
   * [Login](app-launch/login.md)
 
 ## Operations guide

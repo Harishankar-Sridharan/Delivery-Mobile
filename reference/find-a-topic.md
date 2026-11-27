@@ -6,7 +6,7 @@ description: "Find any topic of the Nomadia Delivery mobile app guide in alphabe
 
 ## Overview
 
-Every topic of this guide is listed in alphabetical order, with the section it belongs to and what it helps you do. To browse by theme, see [App Launch](../README.md).
+Every topic of this guide is listed in alphabetical order, with the section it belongs to and what it helps you do. To browse by theme, see [Introduction](../README.md).
 
 ## A
 
@@ -16,7 +16,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Activities](../main_actions/activities/README.md) | Main Actions | Reach your day-to-day tasks: the dashboard, calls and navigation. |
 | [Add Packages on Route](../images/add_packages_on_route.md) | Main Actions | Add new parcels to an existing delivery route. |
 | [Agencies](../images/agencies.md) | Main Actions | Switch between the operational hubs of your organization. |
-| [App Launch](../README.md) | App Launch | Start the app and reach the main menu, with the features of your role. |
+| [App Launch](../app-launch/README.md) | App Launch | Start the app and reach the main menu, with the features of your role. |
 | [Assign the Depot / Building](../no-route-mode/assignthedepot.md) | No Route Mode | Assign a depot or a building to a user profile from the app. |
 
 ## C
@@ -116,5 +116,5 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 
 ## Related topics
 
-* [App Launch](../README.md)
+* [Introduction](../README.md)
 * [Glossary](glossary.md)

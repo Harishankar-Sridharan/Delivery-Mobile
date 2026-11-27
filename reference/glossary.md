@@ -37,5 +37,5 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 
 ## Related topics
 
-* [App Launch](../README.md)
+* [Introduction](../README.md)
 * [Find a Topic (A–Z)](find-a-topic.md)

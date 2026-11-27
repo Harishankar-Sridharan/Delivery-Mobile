@@ -1,7 +1,33 @@
-# App Launch
+# Introduction
 
-The **App Launch** screen is the starting point of the application. After signing in successfully, users are directed to the main interface, where they can access all available features based on their assigned role and permissions. The main menu provides quick navigation to operational tasks, mission management, deposit functions, account settings, and other application features, enabling users to begin their daily activities efficiently.
+The **Nomadia Delivery** mobile app is the field companion of the Nomadia Delivery back office. Deliverers use it to carry out their routes, update the status of each mission, create missions on the spot and handle the depot operations, such as receiving, docking, loading and unloading parcels. Every action is synchronized in real time with the back office, so planners always see the current progress of the deliveries.
 
+The app adapts to the role and the permissions of each user: the main menu shows only the features that the user can use.
+
+## Before you begin
+
+* Have an active account on the **Nomadia Delivery** mobile app, with mobile access enabled in the back office.
+* Install the app on your mobile device, and allow access to the camera to scan barcodes and take photos.
+* Know your agency and, if you work with planned routes, the routes assigned to you.
+
+## Feature overview
+
+* **App launch and sign-in**: The starting point of the app, where you sign in and reach the main menu.
+* **Main actions**: The main menu, with the **Activities**, **Missions**, **Deposit** and **Account** sections.
+* **Missions and routes**: Carry out your routes, deliver or collect parcels, and update missions by scanning.
+* **Depot operations**: Receive, group, dock, store, prepare, load, unload and transfer parcels.
+* **No Route mode**: Track parcels and change their status without planned routes.
+
+## On the mobile app
+
+* Deliverers sign in, open their routes and carry out the missions in order.
+* Each mission moves through its statuses, such as Loaded or Delivered, as the deliverer scans and updates it.
+* Depot staff receive, prepare and load the parcels before the routes start, and unload the undelivered parcels at the end of the day.
+
+## In the back office
+
+* Planners create the missions and the routes, and assign them to the deliverers.
+* They follow the progress of each route in real time, with the statuses, photos and survey answers sent from the app.
 ## Who this guide is for
 
 | Reader | What you will find | Start here |
@@ -16,7 +42,7 @@ The **App Launch** screen is the starting point of the application. After signin
 
 | Section | What you will find |
 | ------- | ------------------ |
-| [App Launch](README.md) | The starting point of the app and its main menu. |
+| [App Launch](app-launch/README.md) | The starting point of the app and its main menu. |
 | [Login](app-launch/login.md) | How to sign in to the app. |
 
 ### Operations guide
@@ -58,9 +84,17 @@ The **App Launch** screen is the starting point of the application. After signin
 | Find a topic by name | [Find a Topic (A–Z)](reference/find-a-topic.md) |
 | Understand a word | [Glossary](reference/glossary.md) |
 
+## Tips
+
+{% hint style="info" %}
+**Real-time synchronization**: Each time a mission status is updated in the app, the change is synchronized immediately with the back office, so that everyone works with up-to-date information.
+{% endhint %}
+
 ## Related topics
 
+* [App Launch](app-launch/README.md)
 * [Login](app-launch/login.md)
 * [Main Actions](images/main_actions.md)
 * [Find a Topic (A–Z)](reference/find-a-topic.md)
 * [Glossary](reference/glossary.md)
+* [Nomadia Delivery back office guide](https://nomadia-docs.gitbook.io/delivery)
