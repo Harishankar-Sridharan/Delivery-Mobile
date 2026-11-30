@@ -2,7 +2,7 @@
 
 **Nomadia Delivery** Receipt is used to acknowledge parcels arriving at a hub, warehouse, airport, or agency. This feature ensures all incoming shipments are correctly logged and updated in the system. Users can quickly process large volumes of incoming freight through scanning or manual status updates.
 
-#### Getting Started
+## Before you begin
 
 * A mobile device with the **Nomadia Delivery** app installed.
 * Required back-office configurations for sub-statuses.
@@ -11,13 +11,13 @@
 
 <img src="../../.gitbook/assets/mobile-receipt_timestamp_0_to_15.png" alt="" width="540">
 
-#### Feature Overview
+## Feature overview
 
 * **Multiple Receptions Page**: Displays the current list of receptions available for processing.
 * **Barcode Scanner**: Uses the device camera to scan and identify parcels.
 * **Sub Status**: Provides specific reasons for the receipt status based on company configuration.
 
-#### How To: Scan a Parcel for Receipt
+## Scan a parcel for receipt
 
 1. Tap the **Barcode Scanner**.
 2. Scan the parcel barcode
@@ -35,7 +35,11 @@
 
 <figure><img src="../../.gitbook/assets/msedge_mDjrrnlMjh.png" alt="" width="563"><figcaption></figcaption></figure>
 
-#### How To: Update Status Manually
+### Result
+
+The package status is updated to **Received** in the back office.
+
+## Update the status manually
 
 1. Use this option when the physical barcode is unreadable or damaged.
 2. Tap the **Barcode Scanner**.
@@ -58,7 +62,11 @@
 
 <figure><img src="../../.gitbook/assets/image (16).png" alt="" width="563"><figcaption></figcaption></figure>
 
-#### How To: Record Damaged Parcels
+### Result
+
+The package status is updated to **Received** in the back office, with the **Manual Scan** sub-status.
+
+## Record damaged parcels
 
 1. Long press the target parcel.
 2. Tap on **Not Received**.
@@ -75,7 +83,11 @@
 
 <figure><img src="../../.gitbook/assets/msedge_iLQHrviUmS.png" alt="" width="563"><figcaption></figcaption></figure>
 
-#### How To: Scan and Receive Containers in the Mobile Application
+### Result
+
+The package status is updated to **Not Received** in the back office.
+
+## Scan and receive containers in the mobile application
 
 1. Open the mobile application on your field device.
 2. Open the Reception module.&#x20;
@@ -94,8 +106,25 @@
 
 <figure><img src="../../.gitbook/assets/shared image (2) (1).jpg" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Productivity Tips
+### Result
 
-* 💡 **Back Office Monitoring**: View all reception updates and machine logs in the back office immediately after confirmation.
-* ⚠️ **Configuration Limits**: Sub-statuses are limited to what has been defined in your back-office configuration.
-* ⚠️ **Mandatory Proof Collection**: Ensure all mandatory proof, such as customer signatures or photos, is captured according to the Back Office sub-status configuration.
+The scanned containers are received.
+
+## Tips
+
+{% hint style="info" %}
+**Back Office Monitoring**: View all reception updates and machine logs in the back office immediately after confirmation.
+{% endhint %}
+
+{% hint style="warning" %}
+**Configuration Limits**: Sub-statuses are limited to what has been defined in your back-office configuration.
+{% endhint %}
+
+{% hint style="warning" %}
+**Mandatory Proof Collection**: Ensure all mandatory proof, such as customer signatures or photos, is captured according to the Back Office sub-status configuration.
+{% endhint %}
+
+## Related topics
+
+* [Deposit](README.md)
+* [Group Management](../../images/group_management.md)

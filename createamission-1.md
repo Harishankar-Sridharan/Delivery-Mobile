@@ -2,7 +2,7 @@
 
 Create pickup or delivery missions directly on mobile devices without using the back office. This feature allows drivers and operators to manage new assignments on the go. Mobile missions synchronize instantly with the back office for immediate processing.
 
-#### Getting Started
+## Before you begin
 
 * Active Nomadia Delivery mobile application.
 * Mobile device with a working camera for barcode scanning.
@@ -10,13 +10,13 @@ Create pickup or delivery missions directly on mobile devices without using the 
 * Open the **Nomadia Delivery** mobile app on your device.
 * Navigate to the mobile dashboard screen.
 
-#### Feature Overview
+## Feature overview
 
 * **Quick Access:** A dedicated section that provides shortcuts to frequently used tasks and features.
 
 <img src=".gitbook/assets/mobile-createamission_timestamp_0_to_29.png" alt="" width="540">
 
-#### How To: Create a Mission
+## Create a mission
 
 1. Navigate to the **Quick Access** section on the mobile dashboard.
 2. Tap the **Create** button.
@@ -53,7 +53,11 @@ Create pickup or delivery missions directly on mobile devices without using the 
 
 <figure><img src=".gitbook/assets/image (5).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Verify Mission Creation
+### Result
+
+The mission is created and appears in your list of missions. It’s synchronized with the back office straight away.
+
+## Verify the mission creation
 
 Once the mission is successfully created:
 
@@ -65,8 +69,21 @@ Once the mission is successfully created:
 
 This completes the Create Mission process.
 
-#### Productivity Tips
+## Tips
 
-* 💡 **Manual Entry**: You can manually type a barcode if the camera cannot read a label.
-* 💡 **Address Shortcuts**: Select **Previous Address** to reuse the last selected address, making it faster to create multiple missions for the same location.
-* 💡 **Instant Synchronization**: Created missions are immediately available to the back office for management.
+{% hint style="info" %}
+**Manual Entry**: You can manually type a barcode if the camera cannot read a label.
+{% endhint %}
+
+{% hint style="info" %}
+**Address Shortcuts**: Select **Previous Address** to reuse the last selected address, making it faster to create multiple missions for the same location.
+{% endhint %}
+
+{% hint style="info" %}
+**Instant Synchronization**: Created missions are immediately available to the back office for management.
+{% endhint %}
+
+## Related topics
+
+* [Main Actions](images/main_actions.md)
+* [Fullfilment - My Route](images/my_route.md)

@@ -2,7 +2,7 @@
 
 Group management allows multiple processes or missions to be grouped together inside a container, pallet, or transport unit. This feature helps dispatchers organize items into single entities for easier transport tracking. Users can complete the grouping process quickly by scanning items and assigning them to specific containers.
 
-#### Getting Started
+## Before you begin
 
 * Prerequisites: Ensure the **can aggregate several missions** setting is enabled for your container types.
 * System Requirements: Access to the **Main actions** menu in the mobile application.
@@ -11,13 +11,13 @@ Group management allows multiple processes or missions to be grouped together in
 
 <figure><img src="../.gitbook/assets/Group Management 1.jpg" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Feature Overview
+## Feature overview
 
 * **Barcode Scanner**: Use this tool at the bottom of the screen to identify machines.
 * **Set an Address**: This field allows you to assign a destination to the container.
 * **Type of Container**: This dropdown menu provides options like **Pallet**, **Parcel**, or **Parts**.
 
-#### How To: Create a Machine Group
+## Create a machine group
 
 1. Open the **Group Management** page from the main menu.
 2. Tap the scan icon to scan the first missions.
@@ -52,9 +52,11 @@ If you see a "No address selected" popup, the system will use the **Agency of Ad
 
 <figure><img src="../.gitbook/assets/msedge_M9O9i0qlrG.png" alt="" width="563"><figcaption></figcaption></figure>
 
+### Result
 
+The selected missions are grouped into one container, and the group is visible in the back office.
 
-#### Ungroup a Child Mission
+## Ungroup a child mission
 
 1. On the **Ungroup** page, tap the **Scan** icon for the container.
 
@@ -70,7 +72,22 @@ If you see a "No address selected" popup, the system will use the **Agency of Ad
 
 <figure><img src="../.gitbook/assets/msedge_vemy1ZWtAv.png" alt="" width="563"><figcaption></figcaption></figure>
 
-#### Productivity Tips
+### Result
 
-* 💡 **Quick Location**: Use **Around Me** to filter addresses near your current GPS location.
-* ⚠️ **Prerequisite Configuration**: Ensure that the **Can Aggregate Several Missions** option is enabled before creating child missions. This setting allows multiple missions to be grouped and managed as child missions within a single container.
+The selected missions are removed from the group, and their updated status is visible in the back office.
+
+## Tips
+
+{% hint style="info" %}
+**Quick Location**: Use **Around Me** to filter addresses near your current GPS location.
+{% endhint %}
+
+{% hint style="warning" %}
+**Prerequisite Configuration**: Ensure that the **Can Aggregate Several Missions** option is enabled before creating child missions. This setting allows multiple missions to be grouped and managed as child missions within a single container.
+{% endhint %}
+
+## Related topics
+
+* [Deposit](../main_actions/deposit/README.md)
+* [Receipt](../main_actions/deposit/receipt.md)
+* [Docking](docking.md)

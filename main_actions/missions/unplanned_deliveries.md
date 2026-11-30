@@ -2,7 +2,7 @@
 
 Manage parcels that have not yet been assigned to a delivery route using the unplanned delivery feature. This tool allows you to identify, load, and schedule unassigned packages into your daily delivery plan. By following these steps, you will ensure every parcel is accounted for and ready for dispatch,.
 
-#### Getting Started
+## Before you begin
 
 To manage unplanned deliveries, ensure you have an active dispatcher account and your mobile device's camera is functioning for scanning.
 
@@ -20,7 +20,7 @@ To manage unplanned deliveries, ensure you have an active dispatcher account and
 
 <img src="../../.gitbook/assets/mobile-unplanned_deliveries_timestamp_0_to_00.png" alt="" width="540">
 
-#### Feature Overview
+## Feature overview
 
 * **Unplanned Delivery Space**: Displays all parcels currently awaiting a route assignment in one central list.
 * **Scan Icon**: Activates the camera to quickly identify a parcel by scanning its barcode.
@@ -28,7 +28,7 @@ To manage unplanned deliveries, ensure you have an active dispatcher account and
 
 <figure><img src="../../.gitbook/assets/Unplanned_deliveries.jpg" alt="" width="563"><figcaption></figcaption></figure>
 
-#### How To: Load and Assign Unplanned Deliveries
+## Load and assign unplanned deliveries
 
 **Identifying and Loading Parcels**
 
@@ -67,8 +67,26 @@ To manage unplanned deliveries, ensure you have an active dispatcher account and
 
 <img src="../../.gitbook/assets/mobile-unplanned_deliveries_timestamp_2_to_19_to_2_to_29.gif" alt="" width="540">
 
-#### Productivity Tips
+### Result
 
-* 💡 **Barcode Efficiency**: Use the scan icon to instantly find a specific parcel instead of scrolling through the list.
-* 💡 **Bulk Processing**: Select multiple parcels at once to assign several deliveries to a route in a single action,.
-* 💡 **Visual Verification**: Check for the small green circle next to a parcel to confirm it has been successfully loaded,.
+The selected parcels are assigned to the chosen route for the selected date.
+
+## Tips
+
+{% hint style="info" %}
+**Barcode Efficiency**: Use the scan icon to instantly find a specific parcel instead of scrolling through the list.
+{% endhint %}
+
+{% hint style="info" %}
+**Bulk Processing**: Select multiple parcels at once to assign several deliveries to a route in a single action,.
+{% endhint %}
+
+{% hint style="info" %}
+**Visual Verification**: Check for the small green circle next to a parcel to confirm it has been successfully loaded,.
+{% endhint %}
+
+## Related topics
+
+* [Missions](README.md)
+* [My Routes](my_routes.md)
+* [Unscheduled Collections](unplanned_deliveries-1.md)

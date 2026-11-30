@@ -2,7 +2,7 @@
 
 The "What's New" feature provides users with immediate access to information regarding the release notes. This application is intended for warehouse operators, dock agents, deliverers, and dispatchers. It is not used by planners.&#x20;
 
-#### Getting Started
+## Before you begin
 
 * Access to the **Nomadia Delivery** mobile application,.
 * An active user account with permissions to release notes.&#x20;
@@ -11,12 +11,12 @@ The "What's New" feature provides users with immediate access to information reg
 
 <img src="../.gitbook/assets/mobile-what&#x27;snew_timestamp_0_to_07.png" alt="" width="540">
 
-#### Feature Overview
+## Feature overview
 
 * **What's New**: This button navigates the user to the update summary screen.&#x20;
 * **Latest Update Page**: This screen displays all current feature descriptions and recent changes. &#x20;
 
-#### How To: Access Latest Updates
+## Access the latest updates
 
 1. Locate the **Main Actions** section at the top of the interface.&#x20;
 2. Tap down within the menu options.&#x20;
@@ -28,6 +28,18 @@ The "What's New" feature provides users with immediate access to information reg
 
 <img src="../.gitbook/assets/mobile-what&#x27;snew_timestamp_0_to_20.png" alt="" width="540">
 
-#### Productivity Tips
+### Result
 
-* 💡 **Stay Updated**: Regularly check this section to read about release notes and optimize your workflow.&#x20;
+The **Release Notes** show the recent changes to **Nomadia Delivery**.
+
+## Tips
+
+{% hint style="info" %}
+**Stay Updated**: Regularly check this section to read about release notes and optimize your workflow.&#x20;
+{% endhint %}
+
+## Related topics
+
+* [Account](../main_actions/account/README.md)
+* [Rate the app](ratetheapp.md)
+* [Log out](logout.md)

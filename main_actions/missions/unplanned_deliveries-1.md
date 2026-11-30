@@ -2,7 +2,7 @@
 
 Manage parcels that have not yet been assigned to a pickup route using the unscheduled collections feature. This tool allows you to identify, load, and schedule unassigned packages into your daily pickup plan. By following these steps, you will ensure every parcel is accounted for and ready for pickup.
 
-#### Getting Started
+## Before you begin
 
 To manage unplanned deliveries, ensure you have an active dispatcher account and your mobile device's camera is functioning for scanning.
 
@@ -14,13 +14,13 @@ To manage unplanned deliveries, ensure you have an active dispatcher account and
 
 <img src="../../.gitbook/assets/mobile-unplanned_deliveries_timestamp_0_to_00.png" alt="" width="540">
 
-#### Feature Overview
+## Feature overview
 
 * **Unscheduled Collections Space**: Displays all parcels currently awaiting a route assignment in one central list.
 * **Scan Icon**: Activates the camera to quickly identify a parcel by scanning its barcode.
 * **Schedule**: Opens the date and route selection menu to assign selected parcels to the delivery plan.
 
-#### How To: Load and Assign Unplanned Collections
+## Load and assign unplanned collections
 
 **Identifying and Loading Parcels**
 
@@ -69,8 +69,22 @@ Take charge of a mission to assign it to yourself and begin the delivery process
 
 <figure><img src="../../.gitbook/assets/Unscheduled collections 3 (2).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
-#### Productivity Tips
+### Result
 
-* 💡 **Bulk Processing**: Select multiple parcels at once to assign several deliveries to a route in a single action,.
-* 💡 **Visual Verification**: Check for the small green circle next to a parcel to confirm it has been successfully loaded,.
+The collection is assigned to you and loaded on your route.
 
+## Tips
+
+{% hint style="info" %}
+**Bulk Processing**: Select multiple parcels at once to assign several deliveries to a route in a single action,.
+{% endhint %}
+
+{% hint style="info" %}
+**Visual Verification**: Check for the small green circle next to a parcel to confirm it has been successfully loaded,.
+{% endhint %}
+
+## Related topics
+
+* [Missions](README.md)
+* [Unplanned Deliveries](unplanned_deliveries.md)
+* [Create my Tour](../../images/create_my_tour.md)

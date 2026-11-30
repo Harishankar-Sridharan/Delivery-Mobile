@@ -2,7 +2,7 @@
 
 The Nomadia Delivery mobile loading feature allows delivery users to manage parcel statuses and track loading activities. Users can verify parcels and missions before starting their routes to ensure efficient preparation. This workflow streamlines the transition from the warehouse to the vehicle.
 
-#### Getting Started
+## Before you begin
 
 * ND mobile application installed on the device.
 * An assigned route available in the application.
@@ -14,7 +14,7 @@ The Nomadia Delivery mobile loading feature allows delivery users to manage parc
 
 <figure><img src="../../.gitbook/assets/Media (18).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
-#### Feature Overview
+## Feature overview
 
 * **To Load**: Displays all parcels and missions pending loading.
 * **Not Loaded**: Lists parcels that are not yet inside the vehicle.
@@ -45,7 +45,7 @@ The Nomadia Delivery mobile loading feature allows delivery users to manage parc
 
 <img src="../../.gitbook/assets/mobile-mobile_loading_timestamp_1_to_36.png" alt="" width="540">
 
-#### How To: Load Parcels via Scanning
+## Load parcels by scanning
 
 1. Access the scan functionality to load parcels quickly.
 
@@ -55,7 +55,11 @@ The Nomadia Delivery mobile loading feature allows delivery users to manage parc
 
 <img src="../../.gitbook/assets/mobile-mobile_loading_timestamp_1_to_06_to_1_to_11.gif" alt="" width="540">
 
-#### How To: Load Parcels Manually - If the physical barcode is unreadable or damaged
+### Result
+
+The scanned parcels are marked as loaded.
+
+## Load parcels manually if the physical barcode is unreadable or damaged
 
 1. Identify the parcel entry in the list if a physical scan is unavailable.
 2. Long press on the parcel entry to update the status manually.
@@ -70,7 +74,11 @@ The Nomadia Delivery mobile loading feature allows delivery users to manage parc
 
 <figure><img src="../../.gitbook/assets/msedge_zoi63OgERg.png" alt="" width="563"><figcaption></figcaption></figure>
 
-#### How To: Finish the Loading Workflow
+### Result
+
+The package status is updated to **Loaded** in the back office.
+
+## Finish the loading workflow
 
 1. Verify all loaded parcels and machines in the list.
 2. Select **Validate** to confirm loading completion.
@@ -87,8 +95,26 @@ If an unexpected parcel or mission is scanned, the application identifies it as 
 
 <img src="../../.gitbook/assets/mobile-mobile_loading_timestamp_2_to_11_to_2_to_18.png" alt="" width="540">
 
-#### Productivity Tips
+### Result
 
-* 💡 **Reset Progress**: Use **Reset all packages** in the ellipse menu to clear all statuses and restart.
-* 💡 **Cleaner View**: Use the **Configuration** option to minimize operation panels for a cleaner interface.
-* ⚠️ **Scanning Issues**: Perform a manual scan via long press if the physical barcode scanner fails.
+The loading is complete, and you can start your route.
+
+## Tips
+
+{% hint style="info" %}
+**Reset Progress**: Use **Reset all packages** in the ellipse menu to clear all statuses and restart.
+{% endhint %}
+
+{% hint style="info" %}
+**Cleaner View**: Use the **Configuration** option to minimize operation panels for a cleaner interface.
+{% endhint %}
+
+{% hint style="warning" %}
+**Scanning Issues**: Perform a manual scan via long press if the physical barcode scanner fails.
+{% endhint %}
+
+## Related topics
+
+* [Deposit](README.md)
+* [Unload](../../images/unload.md)
+* [Transfer Missions](../../images/transfer_missions.md)

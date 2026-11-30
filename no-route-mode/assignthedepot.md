@@ -2,26 +2,26 @@
 
 This feature allows you to assign a specific depot or building to a user profile through the mobile application. It ensures that building assignments stay consistent by synchronizing data between the app and the back office, Using this tool helps dispatchers maintain accurate location records for all field personnel.
 
-#### Getting Started
+## Before you begin
 
 * Active login credentials for the **Nomadia Delivery** mobile application.
 * Access to the back-office management portal to verify assignments.
 
-#### Steps
+## Open the application
 
 1. Open the mobile application and enter your login details.
 2. Enter your login credentials.&#x20;
 
 <img src="../.gitbook/assets/assignthedepot-assignthedepot_timestamp_0_to_15.png" alt="" width="360">
 
-#### Feature Overview
+## Feature overview
 
 * **No depot**: Displays on the dashboard when a user has no building currently assigned.
 * **Edit**: Opens the selection menu to choose a building from the assigned list.
 * **Manage Users**: The back office section where you can view and confirm user location assignments.
 * **Location**: The specific field in the back office that displays the synchronized building name.
 
-#### How To: Assign a Depot / Building
+## Assign a depot / building
 
 1. Log in to the mobile application.
 2. Locate the **No depot** option on the **Dashboard.**
@@ -38,7 +38,11 @@ This feature allows you to assign a specific depot or building to a user profile
 
 <img src="../.gitbook/assets/assignthedepot-assignthedepot_timestamp_0_to_42.png" alt="" width="360">
 
-#### How To: Verify Assignment in Back Office
+### Result
+
+The selected building is displayed on the **Dashboard** and is synchronized with the **Location** field in the back office.
+
+## Verify the assignment in the back office
 
 1. Access the back office portal and click on **Manage Users.**
 2. Click on the specific user you want to check.
@@ -46,6 +50,17 @@ This feature allows you to assign a specific depot or building to a user profile
 
 <figure><img src="../.gitbook/assets/msedge_PbzOFTUu1C.png" alt=""><figcaption></figcaption></figure>
 
-#### Productivity Tips
+### Result
 
-* 💡 **Automatic Syncing**: Building selections made in the mobile app update the back office location field automatically.
+The **Location** field shows the building that you selected in the mobile app.
+
+## Tips
+
+{% hint style="info" %}
+**Automatic Syncing**: Building selections made in the mobile app update the back office location field automatically.
+{% endhint %}
+
+## Related topics
+
+* [No Route Mode](README.md)
+* [Status change](../images/images/statuschange.md)

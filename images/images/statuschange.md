@@ -2,7 +2,7 @@
 
 Update the status of parcels and machines to maintain real-time tracking for the back office. This feature allows you to move items through collection and delivery workflows efficiently. You will achieve full visibility and process continuity by accurately recording each stage of the logistics cycle.&#x20;
 
-#### Getting Started
+## Before you begin
 
 Prerequisites:
 
@@ -11,14 +11,14 @@ Prerequisites:
 
 <img src="../../.gitbook/assets/statuschange-statuschange_timestamp_0_to_11.png" alt="" width="360">
 
-#### Feature Overview
+## Feature overview
 
 * **Delivered**: Toggle this switch to mark an item as successfully delivered.
 * **Reserve name**: Enter the name of the recipient or the person handling the item.
 * **Shuttle:** Select the specific shuttle or timing for the delivery reservation.
 * **Pattern:** A predefined grouping or category applied during the collection step.
 
-#### How To: Update Status to Collected
+## Update the status to Collected
 
 1. Toggle the **DA is collected** option.
 
@@ -50,7 +50,11 @@ Prerequisites:
 
 <img src="../../.gitbook/assets/statuschange-statuschange_timestamp_1_to_55_to_2_to_01.gif" alt="" width="360">
 
-#### How To: Update Status to Delivered
+### Result
+
+The parcel status changes to **Collected**, and the next step of the delivery workflow is triggered.
+
+## Update the status to Delivered
 
 1. Scan the same machine and tap the **Tick mark.**&#x20;
 2. Toggle the **Delivered** status.
@@ -73,8 +77,26 @@ Prerequisites:
 
 <figure><img src="../../.gitbook/assets/msedge_H4qTZJ3gKs.png" alt=""><figcaption></figcaption></figure>
 
-#### Productivity Tips
+### Result
 
-* 💡 **Dispatcher Privileges**: Logging in as a dispatcher allows you to change multiple statuses like collected and delivered.
-* 💡 **Workflow Automation**: Completing a status change automatically triggers the next step in the delivery workflow.
-* ⚠️ **Login Required**: You must be logged in as a dispatch user to ensure status changes sync with the back office.
+The parcel status changes to **Delivered** and is synchronized with the back office.
+
+## Tips
+
+{% hint style="info" %}
+**Dispatcher Privileges**: Logging in as a dispatcher allows you to change multiple statuses like collected and delivered.
+{% endhint %}
+
+{% hint style="info" %}
+**Workflow Automation**: Completing a status change automatically triggers the next step in the delivery workflow.
+{% endhint %}
+
+{% hint style="warning" %}
+**Login Required**: You must be logged in as a dispatch user to ensure status changes sync with the back office.
+{% endhint %}
+
+## Related topics
+
+* [No Route Mode](../../no-route-mode/README.md)
+* [Assign the Depot / Building](../../no-route-mode/assignthedepot.md)
+* [Shuttle Management - Negative Scenario](../shuttlemanagement..md)

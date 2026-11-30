@@ -2,7 +2,7 @@
 
 The Mobile Dashboard provides real-time visibility into route information, including the route date, number of missions, total planned distance (km), total driving time, and the current route status (such as Early, On Time, or Late). This enables users to monitor route progress and operational performance at a glance.
 
-#### Getting Started
+## Before you begin
 
 * Nomadia Delivery mobile application installed.
 * Active user account and login credentials.
@@ -12,7 +12,7 @@ The Mobile Dashboard provides real-time visibility into route information, inclu
 
 <figure><img src="../../.gitbook/assets/image (1) (1).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Feature Overview
+## Feature overview
 
 * **Create**: Generate operational actions directly within the mobile app.
 * **Receipt**: Manage and track parcel receipt operations.
@@ -44,7 +44,7 @@ The Mobile Dashboard provides real-time visibility into route information, inclu
 
 <img src="../../.gitbook/assets/mobile-mobile_dashboard_timestamp_4_to_30.png" alt="" width="540">
 
-#### How To: Track and Manage Routes
+## Track and manage routes
 
 1. Open the **My Route** section from the dashboard.
 
@@ -57,7 +57,11 @@ The Mobile Dashboard provides real-time visibility into route information, inclu
 
 <figure><img src="../../.gitbook/assets/image (3).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### How To: Scan Parcels for Verification
+### Result
+
+You see the progress, the total kilometers and the total work duration of your route.
+
+## Scan parcels for verification
 
 1. Tap the **Information scan** icon at the top right corner.
 
@@ -68,7 +72,11 @@ The Mobile Dashboard provides real-time visibility into route information, inclu
 
 <figure><img src="../../.gitbook/assets/shared image (2).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
-#### How To: Review Recent Activity
+### Result
+
+The parcel details are displayed on the screen.
+
+## Review recent activity
 
 1. Scroll to the **My Latest Action** section on the dashboard.
 2. Identify the **Scanned missions** and mission information.
@@ -76,7 +84,11 @@ The Mobile Dashboard provides real-time visibility into route information, inclu
 
 <figure><img src="../../.gitbook/assets/Media (16).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
-### **How To: Select an Agency**
+### Result
+
+You see the missions that you scanned recently, with the date and time of each action.
+
+## Select an agency
 
 1. View the **Agency selection** pop-up that appears if you have multiple agencies.
 2. Select the required agency from the list.
@@ -84,7 +96,11 @@ The Mobile Dashboard provides real-time visibility into route information, inclu
 
 <figure><img src="../../.gitbook/assets/image (9).png" alt="" width="540"><figcaption></figcaption></figure>
 
-### How To: Synchronize Data
+### Result
+
+The **Dashboard** refreshes and displays the active agency.
+
+## Synchronize data
 
 1. Locate the **Online synchronization** section to review your current status.
 2. Tap the **Refresh** button.
@@ -92,9 +108,29 @@ The Mobile Dashboard provides real-time visibility into route information, inclu
 
 <figure><img src="../../.gitbook/assets/image (11).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Productivity Tips
+### Result
 
-* 💡 **Instant Verification**: Use the **Information scan** to quickly verify parcel details without searching menus.
-* 💡 **Progress Tracking**: Monitor the **Route progress** bar to stay on schedule during deliveries.
-* ⚠️ **Loading Accuracy**: Always check the **Loading status** to ensure parcels aren't "partially loaded" before departure.
-* 💡 **Latest Updates**: Use the **Refresh** button regularly to download the newest data from the back office.
+The latest data is downloaded from the back office, and the **last synchronized timestamp** shows the current time.
+
+## Tips
+
+{% hint style="info" %}
+**Instant Verification**: Use the **Information scan** to quickly verify parcel details without searching menus.
+{% endhint %}
+
+{% hint style="info" %}
+**Progress Tracking**: Monitor the **Route progress** bar to stay on schedule during deliveries.
+{% endhint %}
+
+{% hint style="warning" %}
+**Loading Accuracy**: Always check the **Loading status** to ensure parcels aren't "partially loaded" before departure.
+{% endhint %}
+
+{% hint style="info" %}
+**Latest Updates**: Use the **Refresh** button regularly to download the newest data from the back office.
+{% endhint %}
+
+## Related topics
+
+* [Activities](README.md)
+* [Call](call.md)

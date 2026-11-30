@@ -2,7 +2,7 @@
 
 The **navigate to** feature allows you to access and manage your saved navigation locations. Use this to quickly select destinations and streamline your route planning process.
 
-#### Getting Started
+## Before you begin
 
 * Ensure you have the Nomadia Delivery app installed.
 * Log in to your account.
@@ -11,14 +11,14 @@ The **navigate to** feature allows you to access and manage your saved navigatio
 
 <img src="../../.gitbook/assets/navigate_to-call_timestamp_0_to_04.png" alt="" width="540">
 
-#### Feature Overview
+## Feature overview
 
 * **Navigate To icon**: Opens the menu to view or add navigation points.
 * **Where do you want to go page**: Displays all locations currently saved in the application.
 
 <img src="../../.gitbook/assets/navigate_to-call_timestamp_0_to_12.png" alt="" width="540">
 
-#### How To: Add a New Destination
+## Add a new destination
 
 1. Tap the **navigate to** icon on the **main action screen**.
 
@@ -36,7 +36,21 @@ The **navigate to** feature allows you to access and manage your saved navigatio
 
 <img src="../../.gitbook/assets/navigate_to-call_timestamp_1_to_15_to_1_to_21.gif" alt="" width="540">
 
-#### Productivity Tips
+### Result
 
-* 💡 **Quick Navigation**: Save frequent destinations to the list for instant access during route execution.
-* 💡 Location navigation to the agency is enabled by default in the app
+The new destination is saved in the list, and you can open it from the **Navigate To icon** at any time.
+
+## Tips
+
+{% hint style="info" %}
+**Quick Navigation**: Save frequent destinations to the list for instant access during route execution.
+{% endhint %}
+
+{% hint style="info" %}
+Location navigation to the agency is enabled by default in the app
+{% endhint %}
+
+## Related topics
+
+* [Activities](README.md)
+* [Call](call.md)

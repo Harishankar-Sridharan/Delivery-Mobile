@@ -2,7 +2,7 @@
 
 The Create My Tour feature allows mobile users to manually build and prioritize specific delivery routes directly within the mobile application. Users can define departure times, scan package barcodes, and confirm route creation in real-time; this ensures fleet activities are accurately captured and organized for daily operations.
 
-#### Getting Started
+## Before you begin
 
 * Access to the mobile application.
 * Scanning hardware or integrated camera for barcodes.
@@ -11,7 +11,7 @@ The Create My Tour feature allows mobile users to manually build and prioritize 
 
 <figure><img src="../.gitbook/assets/Create my Tour 1.jpg" alt="" width="563"><figcaption></figcaption></figure>
 
-#### Feature Overview
+## Feature overview
 
 * **Route label**: Displays the unique identifier for the current route,.
 * **Departure time**: Shows the scheduled start time for the delivery tour,.
@@ -20,7 +20,7 @@ The Create My Tour feature allows mobile users to manually build and prioritize 
 * **Order the route**: Toggle used to prioritize the specific route path,.
 * **Scan**: Activates the scanner to register package barcodes,.
 
-#### How To: Create a Route
+## Create a route
 
 1. Tap on **create my tour** in the **missions** menu.&#x20;
 2. Enter a **Route label**.&#x20;
@@ -50,6 +50,18 @@ The Create My Tour feature allows mobile users to manually build and prioritize 
 
 <figure><img src="../.gitbook/assets/Create my tour 1 (2).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
-#### Productivity Tips
+### Result
 
-* 💡 **Route Prioritization**: Toggle the **order the route** option to prioritize the specific path you are taking,.
+The route is created and includes the packages that you scanned.
+
+## Tips
+
+{% hint style="info" %}
+**Route Prioritization**: Toggle the **order the route** option to prioritize the specific path you are taking,.
+{% endhint %}
+
+## Related topics
+
+* [Missions](../main_actions/missions/README.md)
+* [Unscheduled Collections](../main_actions/missions/unplanned_deliveries-1.md)
+* [Add Packages on Route](add_packages_on_route.md)

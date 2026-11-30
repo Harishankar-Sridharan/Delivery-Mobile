@@ -2,7 +2,7 @@
 
 Manage shuttle operations and parcel scanning effectively within the mobile application. This feature ensures parcels are processed at the correct locations, preventing logistics errors, use this guide to handle scanning and resolve location-based errors.
 
-#### Getting Started
+## Before you begin
 
 * Mobile application installed and updated.
 * Valid user login credentials.&#x20;
@@ -10,13 +10,13 @@ Manage shuttle operations and parcel scanning effectively within the mobile appl
 
 <img src="../.gitbook/assets/shuttlemanagement-shuttlemanagement_timestamp_0_to_10.png" alt="" width="360">
 
-#### Feature Overview
+## Feature overview
 
 * **Shuttle Selection**: Choose the specific shuttle assigned to your current task,.
 * **Apply Button**: Confirms the selection of the highlighted shuttle.
 * **Start Button**: Activates the scanning interface for the selected shuttle,.
 
-#### How To: Manage Shuttle Scanning and Errors
+## Manage shuttle scanning and errors
 
 1. Tap on **Shuttle**.
 
@@ -43,6 +43,17 @@ If the scanned parcel is not assigned to your current site, a pop-up appears, Th
 
 <img src="../.gitbook/assets/shuttlemanagement-shuttlemanagement_timestamp_0_to_56.png" alt="" width="360">
 
-#### Productivity Tips
+### Result
 
-* ⚠️ **Incorrect Site Scanning**: Scanning a parcel at a site where it is not expected triggers a warning pop-up,.
+The parcel is scanned for the selected shuttle. If the parcel isn’t expected at this site, a warning pop-up is displayed.
+
+## Tips
+
+{% hint style="warning" %}
+**Incorrect Site Scanning**: Scanning a parcel at a site where it is not expected triggers a warning pop-up,.
+{% endhint %}
+
+## Related topics
+
+* [No Route Mode](../no-route-mode/README.md)
+* [Status change](images/statuschange.md)

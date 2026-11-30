@@ -2,7 +2,7 @@
 
 The **My Route** page provides drivers with access to all delivery routes currently assigned to their account. Users can track delivery progress, access navigation, and perform fulfillment tasks directly from their mobile device. This feature ensures real-time synchronization between the driver's actions and the back-office system.
 
-#### Getting Started
+## Before you begin
 
 To access your assigned work, ensure you meet these requirements:
 
@@ -14,7 +14,7 @@ To access your assigned work, ensure you meet these requirements:
 
 <img src="../.gitbook/assets/mobile-my_route_timestamp_0_to_22.png" alt="" width="540">
 
-#### Feature Overview
+## Feature overview
 
 * The **My Routes** page displays all routes currently assigned to the logged-in user. It provides a centralized workspace for managing daily delivery operations and monitoring route progress. Each route card displays essential information, including the route name, assigned missions, delivery progress, and current route status. Users can select a route to view detailed route information, access navigation, track mission completion, and perform delivery-related actions. This page helps drivers efficiently manage their assigned routes and stay updated on delivery activities throughout the day.
 
@@ -29,7 +29,7 @@ To access your assigned work, ensure you meet these requirements:
 
 <figure><img src="../.gitbook/assets/myroute.jpg" alt="" width="563"><figcaption></figcaption></figure>
 
-#### How To: Interact with Customers
+## Interact with customers
 
 1. Locate the specific **Mission** card in your list.
 2. Tap the **Phone Icon** to view the customer's phone number and call them.
@@ -40,11 +40,15 @@ To access your assigned work, ensure you meet these requirements:
 
 <figure><img src="../.gitbook/assets/myroute_googlemaps.jpg" alt="" width="563"><figcaption></figcaption></figure>
 
-#### How to Load
+### Result
+
+You can call the customer or get turn-by-turn directions to the customer’s location from the mission card.
+
+## Load the vehicle
 
 Refer to the following link to access the Loading page. [https://app.gitbook.com/o/oWGpSeZsFYIlc5oQ3d3d/s/Nos1xNJbOzIyAIJFYYCX/main\_actions/deposit/mobile\_loading](../main_actions/deposit/mobile_loading.md)
 
-#### How to start a route
+## Start a route
 
 1. Complete the loading process.
 2. Once the loading is complete, the **Start My Route** option is displayed.
@@ -52,7 +56,11 @@ Refer to the following link to access the Loading page. [https://app.gitbook.com
 
 <figure><img src="../.gitbook/assets/shared image (5).jpg" alt="" width="540"><figcaption></figcaption></figure>
 
-#### How To: Perform a Delivery
+### Result
+
+The route starts, and you can perform the deliveries from the missions list.
+
+## Perform a delivery
 
 1. Open the **Mission** card once you reach the destination.
 2. Tap the **Play Button** to begin the process.
@@ -81,7 +89,11 @@ Refer to the following link to access the Loading page. [https://app.gitbook.com
 
 <img src="../.gitbook/assets/mobile-my_route_timestamp_4_to_44_to_5_to_00.gif" alt="" width="540">
 
-#### Back Office Synchronization
+### Result
+
+The delivery is validated. The signature, the photos and the delivery information are sent to the back office.
+
+## Back office synchronization
 
 Once delivery is confirmed:
 
@@ -93,9 +105,25 @@ Once delivery is confirmed:
 
 <figure><img src="../.gitbook/assets/msedge_YlwWUXkWnO.png" alt="" width="533"><figcaption></figcaption></figure>
 
-#### Productivity Tips
+## Tips
 
-* 💡 **Automatic Redirection**: The app automatically moves you to the fulfillment page if loading is already done.
-* 💡 **Visual Tracking**: Completed missions appear in green on the map and mission list for easy identification.
-* 💡 **Live Sync**: All signatures and photos are immediately available in the back office once confirmed.
-* ⚠️ **Mandatory Calls**: Calling the customer may be mandatory before continuing depending on your specific user rights.
+{% hint style="info" %}
+**Automatic Redirection**: The app automatically moves you to the fulfillment page if loading is already done.
+{% endhint %}
+
+{% hint style="info" %}
+**Visual Tracking**: Completed missions appear in green on the map and mission list for easy identification.
+{% endhint %}
+
+{% hint style="info" %}
+**Live Sync**: All signatures and photos are immediately available in the back office once confirmed.
+{% endhint %}
+
+{% hint style="warning" %}
+**Mandatory Calls**: Calling the customer may be mandatory before continuing depending on your specific user rights.
+{% endhint %}
+
+## Related topics
+
+* [Create a Mission](../createamission-1.md)
+* [Main Actions](main_actions.md)

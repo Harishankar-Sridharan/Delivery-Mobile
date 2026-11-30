@@ -2,7 +2,7 @@
 
 Docking prepares packages before loading them onto delivery routes. This feature ensures parcels are correctly assigned to a specific route for a particular day. It streamlines the logistics workflow by organizing inventory before it leaves the warehouse.
 
-#### Getting Started
+## Before you begin
 
 * Mobile device with the Nomadia Delivery app installed.
 * Access to the **Main Actions** menu.
@@ -12,14 +12,14 @@ Docking prepares packages before loading them onto delivery routes. This feature
 
 <img src="../.gitbook/assets/mobile-docking_timestamp_0_to_08_to_0_to_17.gif" alt="" width="540">
 
-#### Feature Overview
+## Feature overview
 
 * **Calendar Icon**: Use this to filter and select routes for a specific day.
 * **Barcode Scanner**: Activate this tool to scan parcel identifiers for docking.
 * **Green Small Circle**: This indicator confirms that a parcel has been successfully scanned and docked.
 * **To Be Loaded Status**: Monitor this status in the back office to track progress.
 
-#### How To: Dock Parcels for a Route
+## Dock parcels for a route
 
 1. Tap on **Docking** from the main actions.
 2. Tap the **Calendar Icon** at the top right corner.
@@ -42,8 +42,20 @@ Docking prepares packages before loading them onto delivery routes. This feature
 
 <img src="../.gitbook/assets/mobile-docking_timestamp_1_to_26_to_1_to_37.gif" alt="" width="540">
 
-#### Productivity Tips
+### Result
 
-* 💡 **Back Office Verification**: View the docking status in the **Missions Logs** to confirm completion from the office.
+The route is docked. Its parcels are ready to be loaded, and the back office shows them with the **To Be Loaded** status.
+
+## Tips
+
+{% hint style="info" %}
+**Back Office Verification**: View the docking status in the **Missions Logs** to confirm completion from the office.
+{% endhint %}
 
 <figure><img src="../.gitbook/assets/msedge_UOzgRPmKDq.png" alt="" width="563"><figcaption></figcaption></figure>
+
+## Related topics
+
+* [Deposit](../main_actions/deposit/README.md)
+* [Group Management](group_management.md)
+* [Store](store.md)

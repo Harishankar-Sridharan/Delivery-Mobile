@@ -2,7 +2,7 @@
 
 The store feature allows you to validate dedicated docking areas where parcels are temporarily stored before delivery. This tool helps you identify and track which store a parcel belongs to for better operational visibility. Dispatchers and deliverers can use this to manage parcels effectively before they reach the customer.
 
-#### Getting Started
+## Before you begin
 
 * Access to the **Nomadia Delivery** mobile application.
 * A parcel with a valid barcode for scanning.
@@ -11,13 +11,13 @@ The store feature allows you to validate dedicated docking areas where parcels a
 
 <img src="../.gitbook/assets/mobile-store_timestamp_0_to_34_to_0_to_46.gif" alt="" width="540">
 
-#### Feature Overview
+## Feature overview
 
 * **Store**: Represents a dedicated docking area for temporary parcel storage.
 * **Barcode Scanner**: A tool used to scan parcel labels to link them to the assigned store.
 * **Storage Place**: A field in the back office where the validated store name is displayed for tracking.
 
-#### How To: Validate a Store
+## Validate a store
 
 1. Navigate to the **Main Actions** menu.
 2. Tap **Store**.
@@ -38,11 +38,24 @@ The store feature allows you to validate dedicated docking areas where parcels a
 
 <img src="../.gitbook/assets/mobile-store_timestamp_1_to_30_to_1_to_35.gif" alt="" width="540">
 
+### Result
 
+The parcels are linked to the store, and the store name is displayed in the **Storage Place** field in the back office.
 
-#### Productivity Tips
+## Tips
 
-* 💡 **Operational Visibility**: Use the store validation feature to accurately track exactly which docking area a parcel is located in.
-* ⚠️ **Back Office Verification**: Always check the **Storage Place** field in the back office to ensure the store was saved successfully.
+{% hint style="info" %}
+**Operational Visibility**: Use the store validation feature to accurately track exactly which docking area a parcel is located in.
+{% endhint %}
+
+{% hint style="warning" %}
+**Back Office Verification**: Always check the **Storage Place** field in the back office to ensure the store was saved successfully.
+{% endhint %}
 
 <figure><img src="../.gitbook/assets/msedge_ixADCejMfk.png" alt="" width="563"><figcaption></figcaption></figure>
+
+## Related topics
+
+* [Deposit](../main_actions/deposit/README.md)
+* [Docking](docking.md)
+* [Prepare Packages](../main_actions/deposit/store-1.md)

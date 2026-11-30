@@ -2,7 +2,7 @@
 
 The Unload feature allows drivers to return undelivered parcels to the depot or port efficiently. It ensures accurate inventory tracking by updating the parcel status in real-time for both the driver and the dispatcher,. Using this tool guarantees that every item is accounted for at the end of a route.
 
-#### Getting Started
+## Before you begin
 
 Prerequisites for using the unload feature:
 
@@ -14,12 +14,12 @@ Prerequisites for using the unload feature:
 
 <figure><img src="../.gitbook/assets/image (14).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### Feature Overview
+## Feature overview
 
 * **Unload**: Initiates the return flow for parcels that could not be delivered
 * **Green Circle**: Indicates that a parcel has been successfully scanned and recognized by the system.
 
-#### How To: Unload Parcels
+## Unload parcels
 
 1. Tap the **Unload** button from the main actions menu.
 2. Scan the barcode of the parcel you wish to unload.
@@ -36,7 +36,22 @@ Prerequisites for using the unload feature:
 
 <figure><img src="../.gitbook/assets/msedge_pktW6eEzZZ.png" alt="" width="563"><figcaption></figcaption></figure>
 
-#### Productivity Tips
+### Result
 
-* 💡 **Back Office Sync**: Dispatchers can see the unloading status immediately in the back office after the driver confirms.
-* ⚠️ **Verification Requirement**: Always look for the green circle after scanning to ensure the parcel is correctly logged for return.
+The parcels are returned to the depot, and the unloading status is visible in the mission log and in the back office.
+
+## Tips
+
+{% hint style="info" %}
+**Back Office Sync**: Dispatchers can see the unloading status immediately in the back office after the driver confirms.
+{% endhint %}
+
+{% hint style="warning" %}
+**Verification Requirement**: Always look for the green circle after scanning to ensure the parcel is correctly logged for return.
+{% endhint %}
+
+## Related topics
+
+* [Deposit](../main_actions/deposit/README.md)
+* [Prepare Packages](../main_actions/deposit/store-1.md)
+* [Loading](../main_actions/deposit/mobile_loading.md)

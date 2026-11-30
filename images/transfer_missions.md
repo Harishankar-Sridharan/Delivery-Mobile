@@ -2,7 +2,7 @@
 
 Reassign missions between deliverers instantly using numeric delivery. This feature allows dispatchers to manage route changes and operational issues efficiently. You will achieve a seamless transfer of delivery tasks confirmed in your system.
 
-#### Getting Started
+## Before you begin
 
 * Active Nomadia Delivery mobile account.
 * Mobile device with a functioning camera for scanning.
@@ -12,13 +12,13 @@ Reassign missions between deliverers instantly using numeric delivery. This feat
 
 <img src="../.gitbook/assets/mobile-transfer_missions_timestamp_0_to_21.png" alt="" width="540">
 
-#### Feature Overview
+## Feature overview
 
 * **Transfer missions**: Initiates the process to move a delivery task from one user to another.
 * **Mission's detail**: Displays specific task information to ensure the correct mission is selected for transfer.
 * **I understand**: A confirmation button that acknowledges the scanning instructions.
 
-#### How To: Transfer Machines
+## Transfer machines
 
 1. Open the **Main actions menu**.
 2. Tap **transfer machines**.
@@ -48,7 +48,22 @@ Reassign missions between deliverers instantly using numeric delivery. This feat
 
 <figure><img src="../.gitbook/assets/msedge_M8b87VBjOe.png" alt=""><figcaption></figcaption></figure>
 
-#### Productivity Tips
+### Result
 
-* 💡 **Operational Agility**: Use this feature to handle sudden route changes or issues without manual paperwork.
-* ⚠️ **Accuracy Check**: Always review the mission details before scanning to prevent transferring the wrong delivery task.
+The mission is transferred, a **Synchronization Successful** message is displayed, and the mission appears in the back office.
+
+## Tips
+
+{% hint style="info" %}
+**Operational Agility**: Use this feature to handle sudden route changes or issues without manual paperwork.
+{% endhint %}
+
+{% hint style="warning" %}
+**Accuracy Check**: Always review the mission details before scanning to prevent transferring the wrong delivery task.
+{% endhint %}
+
+## Related topics
+
+* [Deposit](../main_actions/deposit/README.md)
+* [Loading](../main_actions/deposit/mobile_loading.md)
+* [Supervision](supervision.md)

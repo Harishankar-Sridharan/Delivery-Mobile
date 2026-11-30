@@ -2,7 +2,7 @@
 
 The Add Packages on Route feature allows you to quickly integrate new parcels into an existing delivery schedule. This ensures your drivers have updated workloads without manual paperwork. Achieve better route efficiency and real-time package tracking directly from the mobile interface.
 
-#### Getting Started
+## Before you begin
 
 * Active driver or dispatcher account.
 * Packages with valid barcodes for scanning.
@@ -11,7 +11,7 @@ The Add Packages on Route feature allows you to quickly integrate new parcels in
 
 <img src="../.gitbook/assets/mobile-add_packages_on_route_timestamp_0_to_00_to_0_to_09.gif" alt="" width="540">
 
-#### Feature Overview
+## Feature overview
 
 * **Add packages on route**: Found in main actions to start the process.
 * **Calendar icon**: Opens the date selector for route filtering.
@@ -26,7 +26,7 @@ The Add Packages on Route feature allows you to quickly integrate new parcels in
 
 <figure><img src="../.gitbook/assets/image (10).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### How To: Add a Package to an Existing Route
+## Add a package to an existing route
 
 1. Scroll down from the main actions and tap **Add packages on route**,.
 
@@ -64,7 +64,22 @@ The Add Packages on Route feature allows you to quickly integrate new parcels in
 
 <figure><img src="../.gitbook/assets/Add packages on Route 1 (2).jpg" alt="" width="563"><figcaption></figcaption></figure>
 
-#### Productivity Tips
+### Result
 
-* 💡 **Automatic Sequencing**: Toggle the **Order my parcels** option to let the system optimize your delivery order,.
-* ⚠️ **Cross-Agency Handling**: Be aware that scanning packages from different agencies triggers a warning
+The package is added to the selected route and appears in its list of parcels.
+
+## Tips
+
+{% hint style="info" %}
+**Automatic Sequencing**: Toggle the **Order my parcels** option to let the system optimize your delivery order,.
+{% endhint %}
+
+{% hint style="warning" %}
+**Cross-Agency Handling**: Be aware that scanning packages from different agencies triggers a warning
+{% endhint %}
+
+## Related topics
+
+* [Missions](../main_actions/missions/README.md)
+* [Create my Tour](create_my_tour.md)
+* [Update Missions](update_missions.md)

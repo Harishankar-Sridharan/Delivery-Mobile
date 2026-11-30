@@ -2,7 +2,7 @@
 
 The agencies feature allows you to manage different operational hubs within Nomadia Delivery. It ensures your display shows data specific to a chosen location. Selecting an agency updates your dashboard with the relevant information for that site.
 
-#### Getting Started
+## Before you begin
 
 * Mobile device with Nomadia Delivery app installed.
 * Active user account with agency access permissions.
@@ -11,12 +11,12 @@ The agencies feature allows you to manage different operational hubs within Noma
 
 <img src="../.gitbook/assets/mobile-agencies_timestamp_0_to_03.png" alt="" width="540">
 
-#### Feature Overview
+## Feature overview
 
 * **Agencies**: This screen displays a list of all available locations for selection.
 * **Dashboard**: This interface displays the name of the agency you have currently selected.
 
-#### How To: Select an Agency
+## Select an agency
 
 1. Open the **Main actions menu**.
 2. Scroll down through the menu options.
@@ -34,3 +34,12 @@ The agencies feature allows you to manage different operational hubs within Noma
 
 <figure><img src="../.gitbook/assets/Agencies.jpg" alt="" width="563"><figcaption></figcaption></figure>
 
+### Result
+
+The **Dashboard** shows the name of the selected agency, and the app displays the data of that agency.
+
+## Related topics
+
+* [Account](../main_actions/account/README.md)
+* [Parameters](../main_actions/account/parameters.md)
+* [Rate the app](ratetheapp.md)

@@ -2,7 +2,7 @@
 
 The **parameters** feature allows you to customize your application settings and view device information. Use this to adjust distance units, time formats, and language preferences to suit your workflow. It also provides tools to clear application data and verify synchronization status.
 
-#### Getting Started
+## Before you begin
 
 * Access to the Nomadia Delivery mobile application.
 * An active user account and valid login.
@@ -12,7 +12,7 @@ The **parameters** feature allows you to customize your application settings and
 
 <img src="../../.gitbook/assets/mobile-parameters_timestamp_0_05_to_0_12.gif" alt="" width="540">
 
-#### Feature Overview
+## Feature overview
 
 * **Clear the catch**: Clears stored application data to resolve performance issues.
 * **General conditions of use**: Displays the legal terms for using the application.
@@ -24,7 +24,7 @@ The **parameters** feature allows you to customize your application settings and
 
 <img src="../../.gitbook/assets/mobile-parameters_timestamp_1_15_to_1_19.png" alt="" width="540">
 
-#### How To: Clear Application Cache
+## Clear the application cache
 
 1. Tap the gear icon next to **Clear the catch**.
 
@@ -35,7 +35,21 @@ The **parameters** feature allows you to customize your application settings and
 
 <img src="../../.gitbook/assets/mobile-parameters_timestamp_0_19_to_0_29.gif" alt="" width="540">
 
-#### Productivity Tips
+### Result
 
-* ⚠️ **Cache Confirmation**: You must tap **Confirm** on the pop-up for the application's catch to be cleared.
-* 💡 **Connection Monitoring**: Use the **About me** section to check your **Wi-Fi** status and **synchronization status**.
+The application cache is cleared.
+
+## Tips
+
+{% hint style="warning" %}
+**Cache Confirmation**: You must tap **Confirm** on the pop-up for the application's catch to be cleared.
+{% endhint %}
+
+{% hint style="info" %}
+**Connection Monitoring**: Use the **About me** section to check your **Wi-Fi** status and **synchronization status**.
+{% endhint %}
+
+## Related topics
+
+* [Account](README.md)
+* [Agencies](../../images/agencies.md)

@@ -2,20 +2,20 @@
 
 The contact management feature allows you to access and update your list of essential phone numbers. It ensures quick access to key contacts while you are in the field.
 
-#### Getting Started
+## Before you begin
 
 * Mobile device with **Nomadia Delivery** app installed.
 * Active user account.
 * Open the application to the **Main Action Screen**.
 
-#### Feature Overview
+## Feature overview
 
 * **Call Icon**: Opens the contact list for quick communication.
 * **Contact Page**: Displays all previously configured phone numbers.
 
 <figure><img src="../../.gitbook/assets/image (7).png" alt="" width="540"><figcaption></figcaption></figure>
 
-#### How To: Add a New Contact
+## Add a new contact
 
 1. Tap the **Call Icon** on the **Main Action Screen**.
 
@@ -32,7 +32,22 @@ The contact management feature allows you to access and update your list of esse
 
 <img src="../../.gitbook/assets/mobile-call_timestamp_1_to_20_to_1_to_25.gif" alt="" width="540">
 
-#### Productivity Tips
+### Result
 
-* 💡 **Quick Access**: Configured numbers allow for fast communication with important contacts.
-* 💡 **Future Use**: Saved contacts remain in your list for all future tasks.
+The contact is saved in your contact list, and you can call it from the **Call Icon** at any time.
+
+## Tips
+
+{% hint style="info" %}
+**Quick Access**: Configured numbers allow for fast communication with important contacts.
+{% endhint %}
+
+{% hint style="info" %}
+**Future Use**: Saved contacts remain in your list for all future tasks.
+{% endhint %}
+
+## Related topics
+
+* [Activities](README.md)
+* [Dashboard](mobile_dashboard..md)
+* [Navigate to](navigate_to.md)

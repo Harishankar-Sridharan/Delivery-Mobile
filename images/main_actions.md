@@ -2,7 +2,7 @@
 
 The main actions menu allows you to manage your profile and view essential app information. Use this area to customize your identity and facilitate transfers between users. You will achieve a personalized profile and better coordination with other team members.
 
-#### Getting Started
+## Before you begin
 
 * Active account on the **Nomadia Delivery** mobile app.
 * Access to the mobile device camera for photo updates.
@@ -11,7 +11,7 @@ The main actions menu allows you to manage your profile and view essential app i
 
 <img src="../.gitbook/assets/mobile-main_actions_timestamp_0_to_00_to_0_to_10.gif" alt="" width="540">
 
-#### Feature Overview
+## Feature overview
 
 * **Application Logo**: Displays your current profile picture in the sidebar.
 * **Version Number**: Shows the current software version in the upper right corner.
@@ -19,7 +19,7 @@ The main actions menu allows you to manage your profile and view essential app i
 
 <figure><img src="../.gitbook/assets/Main actions.jpg" alt="" width="563"><figcaption></figcaption></figure>
 
-#### How To: Update Profile Image
+## Update the profile image
 
 1. Tap the **camera icon** displayed inside the logo area.
 
@@ -32,7 +32,11 @@ The main actions menu allows you to manage your profile and view essential app i
 
 <img src="../.gitbook/assets/mobile-main_actions_timestamp_0_to_51_to_1_to_00.gif" alt="" width="540">
 
-#### How To: Use QR Code for Transfers
+### Result
+
+Your new profile image is displayed in the main actions menu. If you tap **cancel**, your profile image doesn’t change.
+
+## Use the QR code for transfers
 
 1. Tap the **QR code icon** located next to the logo.
 2. Display the **QR code** for another user to scan.
@@ -40,7 +44,22 @@ The main actions menu allows you to manage your profile and view essential app i
 
 <img src="../.gitbook/assets/mobile-main_actions_timestamp_1_to_30.png" alt="" width="540">
 
-#### Productivity Tips
+### Result
 
-* 💡 **Personal Transfers**: Share your QR code with other users to record a personal transfer between team members.
-* ⚠️ **Cancel Changes**: Tap **cancel** if you select the wrong photo option to avoid updating your logo by mistake.
+Another user scans your QR code to record a personal transfer between team members.
+
+## Tips
+
+{% hint style="info" %}
+**Personal Transfers**: Share your QR code with other users to record a personal transfer between team members.
+{% endhint %}
+
+{% hint style="warning" %}
+**Cancel Changes**: Tap **cancel** if you select the wrong photo option to avoid updating your logo by mistake.
+{% endhint %}
+
+## Related topics
+
+* [Create a Mission](../createamission-1.md)
+* [Activities](../main_actions/activities/README.md)
+* [Missions](../main_actions/missions/README.md)
