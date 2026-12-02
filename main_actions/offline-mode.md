@@ -87,13 +87,9 @@ The operation is saved on your device and sent to the back office when the conne
 
 ### Result
 
-The actions that you carried out offline are sent to the back office. In the back office, the statuses of the missions are updated on the **Missions** page, for example **Loaded** or **Delivered**.
+The actions that you carried out offline are sent to the back office. To check them, the planner opens the route in the back office: from the **Missions** page, click the **Edit** icon of the route, then click **Logs**. The logs show each action sent from the mobile app, for example **Route finished**, with the driver and the date and time.
 
-<figure><img src="../.gitbook/assets/OfflineMode_001.jpg" alt="Mission status counters on the Missions page of the back office"><figcaption><p>The mission statuses on the Missions page of the back office</p></figcaption></figure>
-
-The logs of each mission show the actions sent from the mobile app, with the user and the date and time.
-
-<figure><img src="../.gitbook/assets/msedge_zoi63OgERg.png" alt="Logs of a mission in the back office" width="563"><figcaption><p>The logs of a mission in the back office</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/OfflineMode_003.jpg" alt="Route logs in the back office showing Route finished"><figcaption><p>The route logs in the back office, with the end of the route sent from the mobile app</p></figcaption></figure>
 
 ## Tips
 
