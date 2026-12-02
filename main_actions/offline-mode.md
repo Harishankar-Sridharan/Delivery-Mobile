@@ -10,26 +10,22 @@
 <figure><img src="../.gitbook/assets/OfflineMode_002.jpg" alt="Publish on mobile app in the route Actions menu of the back office"><figcaption><p>Publish the route on the mobile app from the back office</p></figcaption></figure>
 
 * Sign in to the app while your device is still connected to the internet (Wi-Fi or mobile data), so that your route can be downloaded.
-
-<img src="../.gitbook/assets/mobile-my_route_timestamp_0_to_22.png" alt="Route displayed on the dashboard" width="540">
+* Select the agency of your route on the dashboard. For more information, see [Agencies](../images/agencies.md).
 
 ## Feature overview
 
-* **Route download**: When you sign in, the app synchronizes with the server and downloads your route and its missions in the background. You can also start a synchronization yourself from the dashboard.
-* **Work without a network**: Once the route is on your device, you can carry out your regular activities offline: scan barcodes, load the vehicle, store parcels, start the route and deliver to the customers, until the route is complete.
+* **Route download**: When you sign in, the app synchronizes with the server and downloads your route and its missions in the background. Your route is then displayed under **My routes today** on the dashboard.
+* **Synchronization bar**: The bar at the top of the dashboard shows when the app last synchronized, for example **Synced just now** or **Synced at 10:40**, and the connection status, **Online** or **Offline**.
+* **Work without a network**: Once the route is on your device, you can carry out your regular activities offline: scan barcodes, load the vehicle, store parcels, deliver to the customers and finish your route.
 * **Automatic synchronization**: When the internet connection is back, the actions that you carried out offline are synchronized automatically with the back office. You don't need to enter them again.
-* **Synchronization status**: The bottom of the dashboard shows the connection status and the date and time of the last synchronization.
 
-<figure><img src="../.gitbook/assets/image (11).png" alt="Connection status and last synchronization on the dashboard" width="540"><figcaption><p>Connection status and last synchronization on the dashboard</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/OfflineMode_Mobile_001.jpg" alt="Synchronization bar and route on the dashboard" width="300"><figcaption><p>The synchronization bar shows Online, and the route is displayed under My routes today</p></figcaption></figure>
 
 ## Download your route before you go offline
 
 1. Sign in to the app while your device is connected to the internet. For more information, see [Login](../app-launch/login.md).
-2. On the **Dashboard**, check that your route is displayed under **My routes**.
-3. At the bottom of the dashboard, tap the **Refresh** button to download the latest data from the server.
-4. Check that the date and time of the last **Synchronization** are updated.
-
-<figure><img src="../.gitbook/assets/image (11).png" alt="Refresh button on the dashboard" width="540"><figcaption><p>The Refresh button and the last synchronization time</p></figcaption></figure>
+2. On the **Dashboard**, check that the synchronization bar shows **Synced just now** and **Online**.
+3. Check that your route is displayed under **My routes today**, with its date, its number of stops, its time slot, its distance and its packages.
 
 ### Result
 
@@ -37,24 +33,38 @@ Your route and its missions are stored on your device. You can open them even if
 
 ## Work on your route without a network
 
-1. When your device loses its internet connection, keep the app open and continue your work as usual.
-2. Load your vehicle by scanning the parcels. For more information, see [Loading](deposit/mobile_loading.md).
-3. Tap **Start My Route**, then open each mission and scan the parcels to deliver them to the customers.
+1. When your device loses its internet connection, keep the app open. The synchronization bar shows **Offline** and the time of the last synchronization, for example **Synced at 10:40**.
 
-<figure><img src="../.gitbook/assets/shared image (8).jpg" alt="Delivery step of a mission" width="540"><figcaption><p>Scan the parcels of the mission to deliver them</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/OfflineMode_Mobile_002.jpg" alt="Synchronization bar showing Offline" width="300"><figcaption><p>The synchronization bar shows Offline and the time of the last synchronization</p></figcaption></figure>
 
-4. Complete the delivery steps, such as the photo and the signatures, and tap **Confirm**. For more information, see [Perform a delivery](../images/my_route.md#perform-a-delivery).
-5. Continue with the next missions until your route is complete.
+2. If you need to load your vehicle, tap **Load** in the **Quick actions** and scan the parcels. For more information, see [Loading](deposit/mobile_loading.md).
+3. Tap **My routes**, then open your route. The **Roadmap** lists the route start, the stops and the route end.
+
+<figure><img src="../.gitbook/assets/OfflineMode_Mobile_003.jpg" alt="Roadmap of the route" width="300"><figcaption><p>The Roadmap of the route, with the delivery stop</p></figcaption></figure>
+
+4. Tap a stop to open it. The **To do**, **Done** and **Info** tabs show the parcels to deliver, the parcels already delivered and the stop information.
+5. Scan the parcels of the stop with the scanner, the camera or the keyboard at the bottom of the screen, then tap the **check mark** to confirm. When all the parcels are delivered, the stop shows **All parcels are done**. For more information, see [Perform a delivery](../images/my_route.md#perform-a-delivery).
+
+<figure><img src="../.gitbook/assets/OfflineMode_Mobile_004.jpg" alt="Delivery stop with all parcels done" width="300"><figcaption><p>A delivery stop: the tabs, the scan options and the check mark</p></figcaption></figure>
+
+6. Continue with the next stops. The completed stops are listed under **Completed** in the **Roadmap**.
+7. When all the stops are done, tap **Finish my route**.
+
+<figure><img src="../.gitbook/assets/OfflineMode_Mobile_006.jpg" alt="Finish my route button" width="300"><figcaption><p>The Finish my route button</p></figcaption></figure>
+
+8. In **Finish the round**, tap **Finish**. Tap **Continue my route** if you aren't done yet.
+
+<figure><img src="../.gitbook/assets/OfflineMode_Mobile_005.jpg" alt="Finish the round confirmation" width="300"><figcaption><p>Confirm that you want to finish the round</p></figcaption></figure>
 
 ### Result
 
-All your actions, such as loading, deliveries, photos and signatures, are saved on your device until the connection is back.
+Your route is finished in the app. All your actions, such as loading, deliveries and the end of the route, are saved on your device until the connection is back.
 
 ## Synchronize when the connection is back
 
 1. When you reach an area with network coverage, or when you turn your Wi-Fi or mobile data back on, keep the app open.
-2. Wait for the app to synchronize automatically. You can also tap the **Refresh** button on the dashboard to start it straight away.
-3. Check that the dashboard shows **Online** and that the date and time of the last **Synchronization** are updated.
+2. Wait for the app to synchronize automatically.
+3. Check that the synchronization bar of the dashboard shows **Online** and an updated synchronization time.
 
 ### Result
 
@@ -69,15 +79,19 @@ The logs of each mission show the actions sent from the mobile app, with the use
 ## Tips
 
 {% hint style="warning" %}
-**Download the route first**: The app can only work offline with a route that is already on your device. If your route isn't displayed in the app before you lose the connection, you can't open it offline. Sign in and synchronize while you're still connected.
+**Download the route first**: The app can only work offline with a route that is already on your device. If your route isn't displayed under **My routes today** before you lose the connection, you can't open it offline. Sign in while you're still connected.
 {% endhint %}
 
 {% hint style="info" %}
-**Synchronize before you leave**: Tap the **Refresh** button on the dashboard before you leave the depot, so that you have the latest version of your route.
+**Check the synchronization bar**: Before you leave the depot, check that the bar shows **Online** and a recent synchronization time, so that you have the latest version of your route.
 {% endhint %}
 
 {% hint style="info" %}
 **Keep working as usual**: Offline, you follow exactly the same steps as when you're connected. There is nothing to enter again when the connection is back.
+{% endhint %}
+
+{% hint style="warning" %}
+**Finishing is final**: Once you tap **Finish** in **Finish the round**, you can no longer interact with the route.
 {% endhint %}
 
 ## Related topics
@@ -85,5 +99,5 @@ The logs of each mission show the actions sent from the mobile app, with the use
 * [Dashboard](activities/mobile_dashboard..md)
 * [Fullfilment - My Route](../images/my_route.md)
 * [Loading](deposit/mobile_loading.md)
-* [Parameters](account/parameters.md)
+* [Agencies](../images/agencies.md)
 * [Login](../app-launch/login.md)
