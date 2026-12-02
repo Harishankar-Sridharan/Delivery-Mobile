@@ -5,7 +5,10 @@
 ## Before you begin
 
 * Have an active account on the **Nomadia Delivery** mobile app.
-* Have a route created in the back office and published to the mobile app for you. For more information, see [Fullfilment - My Route](../images/my_route.md).
+* Have a route created in the back office and published to the mobile app for you. In the back office, the planner selects the route on the **Missions** page and clicks **Actions** > **Publish on mobile app**. For more information, see [Fullfilment - My Route](../images/my_route.md).
+
+<figure><img src="../.gitbook/assets/OfflineMode_002.jpg" alt="Publish on mobile app in the route Actions menu of the back office"><figcaption><p>Publish the route on the mobile app from the back office</p></figcaption></figure>
+
 * Sign in to the app while your device is still connected to the internet (Wi-Fi or mobile data), so that your route can be downloaded.
 
 <img src="../.gitbook/assets/mobile-my_route_timestamp_0_to_22.png" alt="Route displayed on the dashboard" width="540">
