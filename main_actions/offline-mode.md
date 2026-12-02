@@ -17,6 +17,7 @@
 * **Route download**: When you sign in, the app synchronizes with the server and downloads your route and its missions in the background. Your route is then displayed under **My routes today** on the dashboard.
 * **Synchronization bar**: The bar at the top of the dashboard shows when the app last synchronized, for example **Synced just now** or **Synced at 10:40**, and the connection status, **Online** or **Offline**.
 * **Work without a network**: Once the route is on your device, you can carry out your regular activities offline: scan barcodes, load the vehicle, store parcels, deliver to the customers and finish your route.
+* **Work offline**: A quick action displayed on the dashboard only when your device is offline. It lets you scan parcels for an operation, such as a reception, and record their status.
 * **Automatic synchronization**: When the internet connection is back, the actions that you carried out offline are synchronized automatically with the back office. You don't need to enter them again.
 
 <figure><img src="../.gitbook/assets/OfflineMode_Mobile_001.jpg" alt="Synchronization bar and route on the dashboard" width="300"><figcaption><p>The synchronization bar shows Online, and the route is displayed under My routes today</p></figcaption></figure>
@@ -60,11 +61,29 @@ Your route and its missions are stored on your device. You can open them even if
 
 Your route is finished in the app. All your actions, such as loading, deliveries and the end of the route, are saved on your device until the connection is back.
 
+## Scan parcels with Work offline
+
+When your device is offline, the **Work offline** quick action is displayed on the dashboard. Use it to scan parcels and record an operation, such as a reception, without opening a route.
+
+1. On the **Dashboard**, scroll down the **Quick actions** and tap **Work offline**.
+2. In the list at the top of the screen, select the operation, for example **Reception**.
+3. Scan the parcels with the scanner, the camera or the keyboard at the bottom of the screen.
+4. Check the status toggle, for example **Received**.
+5. Tap the **check mark** to confirm.
+
+<figure><img src="../.gitbook/assets/OfflineMode_Mobile_008.jpg" alt="Work offline screen" width="300"><figcaption><p>The Work offline screen: the operation, the scan options, the status toggle and the check mark</p></figcaption></figure>
+
+### Result
+
+The operation is saved on your device and sent to the back office when the connection is back.
+
 ## Synchronize when the connection is back
 
 1. When you reach an area with network coverage, or when you turn your Wi-Fi or mobile data back on, keep the app open.
 2. Wait for the app to synchronize automatically.
-3. Check that the synchronization bar of the dashboard shows **Online** and an updated synchronization time.
+3. Check that the synchronization bar of the dashboard shows **Synced just now** and **Online**.
+
+<figure><img src="../.gitbook/assets/OfflineMode_Mobile_007.jpg" alt="Synchronization bar showing Synced just now and Online" width="300"><figcaption><p>The synchronization bar shows Online again after the connection is back</p></figcaption></figure>
 
 ### Result
 
