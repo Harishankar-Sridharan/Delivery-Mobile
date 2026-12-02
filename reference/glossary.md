@@ -24,12 +24,14 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Main menu** | The menu that opens from the three-line icon, with the activities, missions, deposit and account sections. See [Main Actions](../images/main_actions.md). |
 | **Mission** | A delivery or pickup task that the deliverer carries out. See [Missions](../main_actions/missions/README.md). |
 | **No Route mode** | A way of working focused on parcel tracking and status changes, without planned routes. See [No Route Mode](../no-route-mode/README.md). |
+| **Offline mode** | Working in the app without an internet connection. The actions are saved on the device and synchronized automatically with the back office when the connection is back. See [Offline Mode](../main_actions/offline-mode.md). |
 | **Receipt** | The acknowledgment of parcels that arrive at a hub, a warehouse, an airport or an agency. See [Receipt](../main_actions/deposit/receipt.md). |
 | **Route** | The ordered list of missions that a deliverer carries out during the day. See [My Routes](../main_actions/missions/my_routes.md) and [Fullfilment - My Route](../images/my_route.md). |
 | **Shuttle** | A transport of parcels between buildings, with the parcels scanned in the app. See [Shuttle Management - Negative Scenario](../images/shuttlemanagement..md). |
 | **Status** | The stage of a parcel or a mission. It is updated in the app and synced to the back office in real time. See [Status change](../images/images/statuschange.md). |
 | **Store** | The validation of the docking area where parcels are kept before delivery. See [Store](../images/store.md). |
 | **Supervision** | The real-time view of delivery operations from the mobile device. See [Supervision](../images/supervision.md). |
+| **Synchronization** | The exchange of data between the app and the back office. It runs when you sign in, when you tap Refresh on the dashboard, and automatically when the connection is back after offline work. See [Offline Mode](../main_actions/offline-mode.md). |
 | **Transfer mission** | The reassignment of missions from one deliverer to another. See [Transfer Missions](../images/transfer_missions.md). |
 | **Unload** | The return of undelivered parcels to the depot. See [Unload](../images/unload.md). |
 | **Unplanned delivery** | A parcel that isn't yet assigned to a delivery route. See [Unplanned Deliveries](../main_actions/missions/unplanned_deliveries.md). |

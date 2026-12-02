@@ -49,7 +49,7 @@ The app adapts to the role and the permissions of each user: the main menu shows
 
 | Section | What you will find |
 | ------- | ------------------ |
-| [Main Actions](images/main_actions.md) | The main menu: [Activities](main_actions/activities/README.md), [Missions](main_actions/missions/README.md), [Deposit](main_actions/deposit/README.md) and [Account](main_actions/account/README.md). |
+| [Main Actions](images/main_actions.md) | The main menu: [Activities](main_actions/activities/README.md), [Missions](main_actions/missions/README.md), [Deposit](main_actions/deposit/README.md) and [Account](main_actions/account/README.md), and [Offline Mode](main_actions/offline-mode.md). |
 | [Create a Mission](createamission-1.md) | How to create pickup or delivery missions on the mobile device. |
 | [Fullfilment - My Route](images/my_route.md) | How to see and carry out the routes assigned to you. |
 
@@ -80,6 +80,7 @@ The app adapts to the role and the permissions of each user: the main menu shows
 | Load my vehicle | [Loading](main_actions/deposit/mobile_loading.md) |
 | Return undelivered parcels | [Unload](images/unload.md) |
 | Give my missions to another deliverer | [Transfer Missions](images/transfer_missions.md) |
+| Keep working without a network | [Offline Mode](main_actions/offline-mode.md) |
 | Change my agency | [Agencies](images/agencies.md) |
 | Find a topic by name | [Find a Topic (A–Z)](reference/find-a-topic.md) |
 | Understand a word | [Glossary](reference/glossary.md) |

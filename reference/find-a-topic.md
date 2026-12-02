@@ -70,6 +70,12 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Navigate to](../main_actions/activities/navigate_to.md) | Main Actions | Access and manage your saved navigation locations. |
 | [No Route Mode](../no-route-mode/README.md) | No Route Mode | Track parcels and change their status without planned routes. |
 
+## O
+
+| Topic | Section | What it helps you do |
+| ----- | ------- | -------------------- |
+| [Offline Mode](../main_actions/offline-mode.md) | Main Actions | Keep working on your route without a network, and synchronize automatically when the connection is back. |
+
 ## P
 
 | Topic | Section | What it helps you do |

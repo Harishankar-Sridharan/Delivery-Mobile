@@ -37,6 +37,7 @@
     * [Rate the app](images/ratetheapp.md)
     * [What's new](images/what'snew.md)
     * [Log out](images/logout.md)
+  * [Offline Mode](main_actions/offline-mode.md)
 * [Create a Mission](createamission-1.md)
 * [Fullfilment - My Route](images/my_route.md)
 
