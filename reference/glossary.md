@@ -19,6 +19,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Deposit** | The section of the main menu for the operations at the depot, such as receipt, docking, loading and unloading. See [Deposit](../main_actions/deposit/README.md). |
 | **Depot / Building** | The site assigned to a user profile in No Route mode. See [Assign the Depot / Building](../no-route-mode/assignthedepot.md). |
 | **Docking** | The preparation of packages before they're loaded onto delivery routes. See [Docking](../images/docking.md). |
+| **End-of-tour questionnaire** | The route end survey that the driver fills in when they finish the route, for example about the fuel level, the odometer and any damage to the vehicle. See [End-of-Tour Questionnaire](../end-of-tour-questionnaire.md). |
 | **Group** | Several missions grouped together inside a container, a pallet or a transport unit. See [Group Management](../images/group_management.md). |
 | **Loading** | The step where the deliverer loads the parcels of the route into the vehicle and their status is updated. See [Loading](../main_actions/deposit/mobile_loading.md). |
 | **Main menu** | The menu that opens from the three-line icon, with the activities, missions, deposit and account sections. See [Main Actions](../images/main_actions.md). |
@@ -31,6 +32,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Status** | The stage of a parcel or a mission. It is updated in the app and synced to the back office in real time. See [Status change](../images/images/statuschange.md). |
 | **Store** | The validation of the docking area where parcels are kept before delivery. See [Store](../images/store.md). |
 | **Supervision** | The real-time view of delivery operations from the mobile device. See [Supervision](../images/supervision.md). |
+| **Survey** | A questionnaire designed in the back office and filled in on the app, for example at the start or the end of the route. The answers are saved in the Survey responses tab of the route. See [End-of-Tour Questionnaire](../end-of-tour-questionnaire.md). |
 | **Synchronization** | The exchange of data between the app and the back office. It runs when you sign in, when you tap Refresh on the dashboard, and automatically when the connection is back after offline work. See [Offline Mode](../main_actions/offline-mode.md). |
 | **Transfer mission** | The reassignment of missions from one deliverer to another. See [Transfer Missions](../images/transfer_missions.md). |
 | **Unload** | The return of undelivered parcels to the depot. See [Unload](../images/unload.md). |

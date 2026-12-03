@@ -52,6 +52,7 @@ The app adapts to the role and the permissions of each user: the main menu shows
 | [Main Actions](images/main_actions.md) | The main menu: [Activities](main_actions/activities/README.md), [Missions](main_actions/missions/README.md), [Deposit](main_actions/deposit/README.md) and [Account](main_actions/account/README.md), and [Offline Mode](main_actions/offline-mode.md). |
 | [Create a Mission](createamission-1.md) | How to create pickup or delivery missions on the mobile device. |
 | [Fullfilment - My Route](images/my_route.md) | How to see and carry out the routes assigned to you. |
+| [End-of-Tour Questionnaire](end-of-tour-questionnaire.md) | How to fill in the vehicle survey at the end of your route. |
 
 ### Scenarios
 
@@ -77,6 +78,7 @@ The app adapts to the role and the permissions of each user: the main menu shows
 | Create a mission | [Create a Mission](createamission-1.md) |
 | Update missions by scanning | [Update Missions](images/update_missions.md) |
 | Receive parcels at the depot | [Receipt](main_actions/deposit/receipt.md) |
+| Fill in the questionnaire at the end of my route | [End-of-Tour Questionnaire](end-of-tour-questionnaire.md) |
 | Load my vehicle | [Loading](main_actions/deposit/mobile_loading.md) |
 | Return undelivered parcels | [Unload](images/unload.md) |
 | Give my missions to another deliverer | [Transfer Missions](images/transfer_missions.md) |

@@ -35,6 +35,12 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Deposit](../main_actions/deposit/README.md) | Main Actions | Run the depot operations: receipt, docking, storage, preparation, loading, unloading, transfer and supervision. |
 | [Docking](../images/docking.md) | Main Actions | Prepare packages before they're loaded onto delivery routes. |
 
+## E
+
+| Topic | Section | What it helps you do |
+| ----- | ------- | -------------------- |
+| [End-of-Tour Questionnaire](../end-of-tour-questionnaire.md) | Operations guide | Fill in the vehicle survey at the end of your route, and view the answers in the back office. |
+
 ## F
 
 | Topic | Section | What it helps you do |

@@ -40,6 +40,7 @@
   * [Offline Mode](main_actions/offline-mode.md)
 * [Create a Mission](createamission-1.md)
 * [Fullfilment - My Route](images/my_route.md)
+* [End-of-Tour Questionnaire](end-of-tour-questionnaire.md)
 
 ## Scenarios
 
