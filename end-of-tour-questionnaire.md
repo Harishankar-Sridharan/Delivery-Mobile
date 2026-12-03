@@ -102,6 +102,10 @@ You see the condition of the vehicle at the end of the route. Compare the answer
 {% endhint %}
 
 {% hint style="info" %}
+**No questionnaire set**: If the agency has no **After route survey**, no questionnaire is displayed: when the driver taps **Finish**, the app returns straight to the **Dashboard**.
+{% endhint %}
+
+{% hint style="info" %}
 **Compare start and end**: Ask the same questions in the route start and route end surveys, such as the odometer reading and the fuel level, so that dispatchers can compare the vehicle before and after the route.
 {% endhint %}
 
