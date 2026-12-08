@@ -10,14 +10,15 @@
 
 ## Feature overview
 
-* **Go there**: The button with the arrow icon that opens your navigation app with the address of the stop. It is available on the stop card of the **Roadmap** map view and in the **Info** tab of the stop.
+* **Go there**: The button with the arrow icon that opens your navigation app on the location of the stop. It is available on the stop card of the **Roadmap** map view and in the **Info** tab of the stop.
+* **Map icon of the stop**: The map icon next to the phone icon in the **Info** tab of the stop. It opens the **Roadmap** map view, with the card of the stop and its **Go there** and **Open** buttons.
 * **Navigation app**: The app installed on your phone that gives the directions, for example **Google Maps**. The Nomadia Delivery app passes it the location of the stop, which is shown with a pin and its GPS coordinates.
 * **Distance**: The **Info** tab of the stop shows the distance between your current position and the stop.
 * **Navigate to**: To go to a saved place, such as your agency, rather than to a stop, use **Navigate to** in the **Activities** menu. For more information, see [Navigate to](main_actions/activities/navigate_to.md).
 
 ## Open the navigation app from the Roadmap map
 
-1. Open your route. In the **Roadmap**, tap the **map** icon at the top of the screen to display the map view.
+1. Open your route. In the **Roadmap**, tap the **map** icon at the top of the screen to display the map view. You can also tap the map icon in the **Info** tab of a stop.
 2. On the card of the stop at the bottom of the screen, tap **Go there**.
 
 <figure><img src=".gitbook/assets/NavApps_Mobile_001.jpg" alt="Roadmap map view with the Go there button on the stop card" width="300"><figcaption><p>The map icon and the Go there button of the stop card</p></figcaption></figure>
