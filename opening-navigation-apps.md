@@ -22,6 +22,8 @@
 
 <figure><img src=".gitbook/assets/NavApps_Mobile_001.jpg" alt="Roadmap map view with the Go there button on the stop card" width="300"><figcaption><p>The map icon and the Go there button of the stop card</p></figcaption></figure>
 
+3. At the bottom of the screen, your phone lists the navigation apps installed. Tap the app to use, for example **Google Maps**.
+
 ### Result
 
 Your navigation app opens with the address of the stop, and you can start the directions.
@@ -34,6 +36,10 @@ Your navigation app opens with the address of the stop, and you can start the di
 
 <figure><img src=".gitbook/assets/NavApps_Mobile_002.jpg" alt="Info tab of a stop with the Go there button" width="300"><figcaption><p>The Go there button in the Info tab of the stop</p></figcaption></figure>
 
+4. At the bottom of the screen, tap the navigation app to use, for example **Google Maps**.
+
+<figure><img src=".gitbook/assets/NavApps_Mobile_003.jpg" alt="Navigation apps listed at the bottom of the screen" width="300"><figcaption><p>Choose the navigation app, for example Google Maps</p></figcaption></figure>
+
 ### Result
 
 Your navigation app opens with the address of the stop. When you arrive, switch back to the Nomadia Delivery app to deliver the stop. For more information, see [Fullfilment - My Route](images/my_route.md).
@@ -45,7 +51,7 @@ Your navigation app opens with the address of the stop. When you arrive, switch 
 {% endhint %}
 
 {% hint style="info" %}
-**Several navigation apps**: If more than one navigation app is installed on your phone, your phone may ask you which one to use. Choose your usual app, for example **Google Maps**.
+**Choose your usual app**: The list at the bottom of the screen shows the navigation apps installed on your phone. Choose the one you usually drive with, for example **Google Maps**.
 {% endhint %}
 
 ## Related topics
