@@ -1,6 +1,6 @@
 # Client Feedback at Signing
 
-**Client feedback at signing** lets the customer leave a note or a comment, called a **reserve**, when they receive a delivery and sign for it on the driver's phone. The customer uses it to record remarks about the delivery, for example a damaged box, a missing item or a late arrival, before they sign. The reserve is saved with the proof of delivery, together with the signature, the name of the signatory and the photos, so that the planners can follow up on it in the back office.
+**Client feedback at signing** lets the customer leave a note or a comment, called a **reserve**, when they receive a delivery and sign for it on the driver's phone. The customer uses it to record remarks about the delivery, for example a damaged box, a missing item or a late arrival, before they sign. The reserve is saved with the proof of delivery, together with the signatures and the photos, so that the planners can follow up on it in the back office.
 
 ## Before you begin
 
@@ -12,7 +12,8 @@
 * **Reserve**: The customer's note or comment about the delivery, typed on the driver's phone before the signature.
 * **Proof of Delivery settings**: In the back office, each sub-status has a **Proof of Delivery** section that sets what the app asks for when the driver uses this sub-status: **Receiver's name**, **Signature**, **Worker signature**, **Picture**, **Delivery notice**, **Reserve** and **Floor**.
 * **Hidden, Visible or Mandatory**: Each setting is **Hidden** (the app doesn't show it), **Visible** (the app shows it) or **Mandatory** (the delivery can't be confirmed until it is filled in).
-* **Customer signature**: After the reserve, the customer enters the **Name of the signatory** and signs in **Signature of recipient**.
+* **Customer signature**: After the reserve, the customer signs in **Signature of recipient**. Depending on the settings of the sub-status, the driver then signs in **Signature of delivery man**.
+* **Logs**: In the back office, the reserve is shown in the **Logs** of the mission, with the sub-status, the signatures and the photos of the delivery.
 
 ## Set up the client feedback in the back office
 
@@ -36,21 +37,49 @@ When a driver delivers with this sub-status, the app asks the customer for a res
 
 ## Enter the client feedback when delivering
 
-1. Open the stop and deliver the parcels as usual: scan the parcels, and then take the photos if they are requested. For more information, see [Fullfilment - My Route](images/my_route.md).
-2. When the reserve screen opens, hand the phone to the customer. The customer types their note or comment about the delivery in the text field. If the **Reserve** is **Mandatory**, the screen shows **You must enter a reserve**, and the delivery can't continue until the field is filled in.
+1. Open the stop and scan the parcel. You can also tap the **keyboard** icon and type the barcode of the parcel. For more information, see [Fullfilment - My Route](images/my_route.md).
+2. Swipe **Now delivers** to the right.
 
-<figure><img src=".gitbook/assets/statuschange-statuschange_timestamp_1_to_24.png" alt="Reserve screen with the text field" width="300"><figcaption><p>The reserve screen, where the customer types their feedback</p></figcaption></figure>
+<figure><img src=".gitbook/assets/ClientFeedback_Mobile_001.jpg" alt="Now delivers and Do not deliver options after scanning a parcel" width="300"><figcaption><p>Swipe Now delivers to deliver the parcel</p></figcaption></figure>
 
-3. Tap the **right arrow** to continue.
-4. On the **Customer signature** screen, the customer enters the **Name of the signatory** and signs in **Signature of recipient**.
+3. On the **Reason** screen, swipe the sub-status where the reserve is set, for example **Dropped at the doorstep**.
 
-<figure><img src=".gitbook/assets/statuschange-statuschange_timestamp_3_to_45.png" alt="Customer signature screen with the name of the signatory and the signature" width="300"><figcaption><p>The Customer signature screen</p></figcaption></figure>
+<figure><img src=".gitbook/assets/ClientFeedback_Mobile_002.jpg" alt="Reason screen with the Dropped at the doorstep sub-status" width="300"><figcaption><p>The Reason screen</p></figcaption></figure>
 
-5. Tap the **check mark**, and then tap **Confirm** to validate the delivery.
+4. If the **Other actions** screen opens, tap the **right arrow**.
+5. Take the photos of the delivery if they are requested, and then tap **Next**.
+6. When the reserve screen opens, hand the phone to the customer. The customer types their note or comment about the delivery in the text field, for example **Box slightly damaged on one corner**.
+7. Tap the **right arrow** to continue.
+
+<figure><img src=".gitbook/assets/ClientFeedback_Mobile_003.jpg" alt="Reserve screen with the customer's note and the right arrow" width="300"><figcaption><p>The reserve screen, where the customer types their feedback</p></figcaption></figure>
+
+8. On the **Customer signature** screen, the customer signs in **Signature of recipient**, and then taps the **right arrow**.
+
+<figure><img src=".gitbook/assets/ClientFeedback_Mobile_004.jpg" alt="Customer signature screen with the signature of the recipient" width="300"><figcaption><p>The Customer signature screen</p></figcaption></figure>
+
+9. If **Signature of delivery man** is requested, sign in the box, and then tap the **check mark**.
+
+<figure><img src=".gitbook/assets/ClientFeedback_Mobile_005.jpg" alt="Signature of delivery man screen with the check mark" width="300"><figcaption><p>The driver signs after the customer</p></figcaption></figure>
+
+10. Tap **Confirm** to validate the delivery.
+
+<figure><img src=".gitbook/assets/ClientFeedback_Mobile_006.jpg" alt="Validate delivery confirmation with the Confirm button" width="300"><figcaption><p>Confirm the delivery</p></figcaption></figure>
 
 ### Result
 
-The delivery is confirmed. The reserve of the customer is saved with the proof of delivery, together with the signature, the name of the signatory and the photos, and it is sent to the back office.
+The delivery is confirmed. The reserve of the customer is saved with the proof of delivery, together with the signatures and the photos, and it is sent to the back office.
+
+## View the client feedback in the back office
+
+1. In the back office, go to **Missions**, and then click the **Edit** icon of the delivered mission.
+2. Click **Logs**.
+3. In the **Delivered** event, click **Learn more**.
+
+<figure><img src=".gitbook/assets/ClientFeedback_003.jpg" alt="Logs of a delivered mission with the Reserve of the customer"><figcaption><p>The reserve in the Logs of the mission</p></figcaption></figure>
+
+### Result
+
+The **Reserve** line shows the customer's note, together with the sub-status, the signature of the recipient, the signature of the driver and the photos of the delivery. For more information, see [Mission Logs](https://nomadia-docs.gitbook.io/delivery/operations-guide/8-6-missions/mission-logs).
 
 ## Tips
 
@@ -60,6 +89,10 @@ The delivery is confirmed. The reserve of the customer is saved with the proof o
 
 {% hint style="info" %}
 **Visible or Mandatory**: Choose **Visible** to let customers leave feedback when they want, and **Mandatory** only for the deliveries where you always need a remark from the customer.
+{% endhint %}
+
+{% hint style="info" %}
+**Take clear photos**: The app refuses photos that are too dark and shows **Insufficient quality**. Turn on the torch in the camera screen if needed.
 {% endhint %}
 
 {% hint style="warning" %}
