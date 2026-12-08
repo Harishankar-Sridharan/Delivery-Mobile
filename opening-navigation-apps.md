@@ -1,0 +1,56 @@
+# Opening Navigation Apps
+
+**Opening navigation apps** lets you get turn-by-turn directions to a customer straight from the **Nomadia Delivery** mobile app. When you fulfil a mission, the **Go there** button, with its arrow icon, opens the navigation app installed on your phone, for example **Google Maps**, with the address of the stop. You don't need to type the address yourself, and you can come back to the mission in the Nomadia Delivery app when you arrive.
+
+## Before you begin
+
+* Have an active account on the **Nomadia Delivery** mobile app, with a route published to you.
+* Install a navigation app on your phone, for example **Google Maps**.
+* Allow the Nomadia Delivery app to use your location, so that the distance to the stop and your position on the map are correct.
+
+## Feature overview
+
+* **Go there**: The button with the arrow icon that opens your navigation app with the address of the stop. It is available on the stop card of the **Roadmap** map view and in the **Info** tab of the stop.
+* **Navigation app**: The app installed on your phone that gives the directions, for example **Google Maps**. The Nomadia Delivery app passes it the address of the stop.
+* **Distance**: The **Info** tab of the stop shows the distance between your current position and the stop.
+* **Navigate to**: To go to a saved place, such as your agency, rather than to a stop, use **Navigate to** in the **Activities** menu. For more information, see [Navigate to](main_actions/activities/navigate_to.md).
+
+## Open the navigation app from the Roadmap map
+
+1. Open your route. In the **Roadmap**, tap the **map** icon at the top of the screen to display the map view.
+2. On the card of the stop at the bottom of the screen, tap **Go there**.
+
+<figure><img src=".gitbook/assets/NavApps_Mobile_001.jpg" alt="Roadmap map view with the Go there button on the stop card" width="300"><figcaption><p>The map icon and the Go there button of the stop card</p></figcaption></figure>
+
+### Result
+
+Your navigation app opens with the address of the stop, and you can start the directions.
+
+## Open the navigation app from the stop details
+
+1. Open your route, and then tap the stop in the **Roadmap**.
+2. Tap the **Info** tab. It shows the customer, the address, the time slot and the distance to the stop.
+3. Tap **Go there**.
+
+<figure><img src=".gitbook/assets/NavApps_Mobile_002.jpg" alt="Info tab of a stop with the Go there button" width="300"><figcaption><p>The Go there button in the Info tab of the stop</p></figcaption></figure>
+
+### Result
+
+Your navigation app opens with the address of the stop. When you arrive, switch back to the Nomadia Delivery app to deliver the stop. For more information, see [Fullfilment - My Route](images/my_route.md).
+
+## Tips
+
+{% hint style="info" %}
+**Check the address first**: Before you tap **Go there**, check the address in the **Info** tab of the stop, so that you navigate to the right place.
+{% endhint %}
+
+{% hint style="info" %}
+**Several navigation apps**: If more than one navigation app is installed on your phone, your phone may ask you which one to use. Choose your usual app, for example **Google Maps**.
+{% endhint %}
+
+## Related topics
+
+* [Fullfilment - My Route](images/my_route.md)
+* [Navigate to](main_actions/activities/navigate_to.md)
+* [Call](main_actions/activities/call.md)
+* [Offline Mode](main_actions/offline-mode.md)

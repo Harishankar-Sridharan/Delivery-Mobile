@@ -20,6 +20,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Depot / Building** | The site assigned to a user profile in No Route mode. See [Assign the Depot / Building](../no-route-mode/assignthedepot.md). |
 | **Docking** | The preparation of packages before they're loaded onto delivery routes. See [Docking](../images/docking.md). |
 | **End-of-tour questionnaire** | The route end survey that the driver fills in when they finish the route, for example about the fuel level, the odometer and any damage to the vehicle. See [End-of-Tour Questionnaire](../end-of-tour-questionnaire.md). |
+| **Go there** | The button with an arrow icon that opens the navigation app of the phone, for example Google Maps, with the address of the stop. See [Opening Navigation Apps](../opening-navigation-apps.md). |
 | **Group** | Several missions grouped together inside a container, a pallet or a transport unit. See [Group Management](../images/group_management.md). |
 | **Loading** | The step where the deliverer loads the parcels of the route into the vehicle and their status is updated. See [Loading](../main_actions/deposit/mobile_loading.md). |
 | **Main menu** | The menu that opens from the three-line icon, with the activities, missions, deposit and account sections. See [Main Actions](../images/main_actions.md). |

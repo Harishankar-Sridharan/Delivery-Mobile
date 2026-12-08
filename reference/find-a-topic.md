@@ -81,6 +81,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
 | [Offline Mode](../main_actions/offline-mode.md) | Main Actions | Keep working on your route without a network, and synchronize automatically when the connection is back. |
+| [Opening Navigation Apps](../opening-navigation-apps.md) | Operations guide | Open Google Maps or another navigation app with the address of a stop. |
 
 ## P
 

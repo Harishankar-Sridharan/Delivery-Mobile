@@ -53,6 +53,7 @@ The app adapts to the role and the permissions of each user: the main menu shows
 | [Create a Mission](createamission-1.md) | How to create pickup or delivery missions on the mobile device. |
 | [Fullfilment - My Route](images/my_route.md) | How to see and carry out the routes assigned to you. |
 | [End-of-Tour Questionnaire](end-of-tour-questionnaire.md) | How to fill in the vehicle survey at the end of your route. |
+| [Opening Navigation Apps](opening-navigation-apps.md) | How to open Google Maps or another navigation app to drive to a stop. |
 
 ### Scenarios
 
@@ -79,6 +80,7 @@ The app adapts to the role and the permissions of each user: the main menu shows
 | Update missions by scanning | [Update Missions](images/update_missions.md) |
 | Receive parcels at the depot | [Receipt](main_actions/deposit/receipt.md) |
 | Fill in the questionnaire at the end of my route | [End-of-Tour Questionnaire](end-of-tour-questionnaire.md) |
+| Get directions to a customer | [Opening Navigation Apps](opening-navigation-apps.md) |
 | Load my vehicle | [Loading](main_actions/deposit/mobile_loading.md) |
 | Return undelivered parcels | [Unload](images/unload.md) |
 | Give my missions to another deliverer | [Transfer Missions](images/transfer_missions.md) |
