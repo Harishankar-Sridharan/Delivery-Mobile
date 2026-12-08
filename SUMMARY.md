@@ -42,6 +42,7 @@
 * [Fullfilment - My Route](images/my_route.md)
 * [End-of-Tour Questionnaire](end-of-tour-questionnaire.md)
 * [Opening Navigation Apps](opening-navigation-apps.md)
+* [Client Feedback at Signing](client-feedback-at-signing.md)
 
 ## Scenarios
 

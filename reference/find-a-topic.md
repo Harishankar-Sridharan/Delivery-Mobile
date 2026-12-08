@@ -24,6 +24,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
 | [Call](../main_actions/activities/call.md) | Main Actions | Access and update your list of essential phone numbers. |
+| [Client Feedback at Signing](../client-feedback-at-signing.md) | Operations guide | Let the customer leave a note about the delivery before signing. |
 | [Create a Mission](../createamission-1.md) | Create a Mission | Create pickup or delivery missions on the mobile device, without the back office. |
 | [Create my Tour](../images/create_my_tour.md) | Main Actions | Build and prioritize your own delivery route directly in the app. |
 

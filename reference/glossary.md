@@ -28,6 +28,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **No Route mode** | A way of working focused on parcel tracking and status changes, without planned routes. See [No Route Mode](../no-route-mode/README.md). |
 | **Offline mode** | Working in the app without an internet connection. The actions are saved on the device and synchronized automatically with the back office when the connection is back. See [Offline Mode](../main_actions/offline-mode.md). |
 | **Receipt** | The acknowledgment of parcels that arrive at a hub, a warehouse, an airport or an agency. See [Receipt](../main_actions/deposit/receipt.md). |
+| **Reserve** | The note or comment that the customer types on the driver's phone before signing for a delivery. It is set per sub-status in the back office. See [Client Feedback at Signing](../client-feedback-at-signing.md). |
 | **Route** | The ordered list of missions that a deliverer carries out during the day. See [My Routes](../main_actions/missions/my_routes.md) and [Fullfilment - My Route](../images/my_route.md). |
 | **Shuttle** | A transport of parcels between buildings, with the parcels scanned in the app. See [Shuttle Management - Negative Scenario](../images/shuttlemanagement..md). |
 | **Status** | The stage of a parcel or a mission. It is updated in the app and synced to the back office in real time. See [Status change](../images/images/statuschange.md). |
